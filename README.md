@@ -75,3 +75,12 @@ The build checks every published field word for word against its PDF page. It fa
   - This works in Edge or Chrome on a computer. On phones, use backup import/export with a copy from the folder.
 - **Security:** the tracker locks after 15 minutes of inactivity or 2 minutes in the background. Each wrong passphrase doubles the wait before the next try, up to 60 seconds.
 - It's a working aid. **DTMS remains the system of record.**
+
+## Class password
+The medic site can ask for a class password, which an instructor sets per class and changes afterward.
+1. Open **/password-tool.html** on the site, for example https://keegantsmith-cs.github.io/68w-sustainment/password-tool.html.
+2. Enter the new password and an optional class label, then choose **Make password file**. (**Make "no password" file** turns the password off.)
+3. Copy the text, use the tool's link to open `class-password.json` on GitHub, paste over everything, and commit.
+4. Within a minute or two, every device has to enter the new password. The old one stops working.
+
+The file holds only a salted PBKDF2 hash, never the password. **This is a convenience gate, not security:** the site is static and public, so its PDFs and data files can still be reached directly. The Trainer Tracker has its own separate, encrypted passphrase and isn't affected.

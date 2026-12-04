@@ -488,8 +488,60 @@
   document.addEventListener("click", (e) => { if (!menu.hidden && !menu.contains(e.target)) closeMenu(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
 
-  window.addEventListener("hashchange", route);
-  route();
+  /* ---------- class password (set per class in class-password.json) ----------
+     A convenience gate for class use, not security: the site is public and static, so the
+     content can still be reached directly. Only a salted PBKDF2 hash is published. */
+  const CLASS_OK = "68w:class-ok", CLASS_CFG = "68w:class-cfg";
+  async function classConfig() {
+    try {
+      const r = await fetch("class-password.json", { cache: "no-store" });
+      if (r.ok) { const cfg = await r.json(); localStorage.setItem(CLASS_CFG, JSON.stringify(cfg)); return cfg; }
+    } catch {}
+    try { return JSON.parse(localStorage.getItem(CLASS_CFG) || "null"); } catch { return null; }   // offline: last known
+  }
+  async function classHash(pass, cfg) {
+    const enc = new TextEncoder();
+    const base = await crypto.subtle.importKey("raw", enc.encode(pass), "PBKDF2", false, ["deriveBits"]);
+    const salt = Uint8Array.from(atob(cfg.salt), (c) => c.charCodeAt(0));
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt, iterations: cfg.iterations || 200000, hash: "SHA-256" }, base, 256);
+    return btoa(String.fromCharCode(...new Uint8Array(bits)));
+  }
+  async function classGate() {
+    const cfg = await classConfig();
+    if (!cfg || !cfg.enabled || !cfg.hash || !window.crypto?.subtle) return;
+    const token = `${cfg.salt}:${cfg.hash}`;
+    if (localStorage.getItem(CLASS_OK) === token) return;     // this device already entered the current password
+    const nav = document.querySelector(".bottom-nav"), acts = document.querySelector(".top-actions");
+    nav.style.display = "none"; acts.style.display = "none";
+    app.innerHTML = `<div class="view"><section class="gate">
+        <p class="eyebrow">Class access</p>
+        <h1>Enter the class password</h1>
+        <p class="meta">${cfg.label ? esc(cfg.label) + " · " : ""}Your instructor will give you the password for this class.</p>
+        <form class="gate-form" id="classForm" autocomplete="off">
+          <input type="password" name="pw" aria-label="Class password" placeholder="Class password" required autofocus>
+          <button class="btn" type="submit">Enter</button>
+        </form>
+        <p class="err" id="classErr" role="alert"></p>
+      </section></div>`;
+    await new Promise((resolve) => {
+      document.getElementById("classForm").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const f = e.target, err = document.getElementById("classErr");
+        f.querySelector("button").disabled = true;
+        const ok = (await classHash(new FormData(f).get("pw"), cfg)) === cfg.hash;
+        if (ok) { localStorage.setItem(CLASS_OK, token); resolve(); return; }
+        await new Promise((r) => setTimeout(r, 1200));           // slow down guessing a little
+        err.textContent = "That password isn't right. Check with your instructor.";
+        f.querySelector("button").disabled = false; f.reset(); f.pw.focus();
+      });
+    });
+    nav.style.display = ""; acts.style.display = "";
+  }
+
+  classGate().then(() => {
+    window.addEventListener("hashchange", route);
+    route();
+  });
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
