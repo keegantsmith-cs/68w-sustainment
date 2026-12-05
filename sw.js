@@ -1,6 +1,6 @@
 // Offline support: caches the app shell, and any document a user opens.
 // Bump VERSION whenever you change the app files so phones pick up the update.
-const VERSION = "68w-v21";
+const VERSION = "68w-v22";
 const SHELL = ["./", "index.html", "css/styles.css", "js/boot.js", "js/art.js", "js/app.js", "assets/icon.svg", "assets/vendor/pdfjs/pdf.min.js", "assets/vendor/pdfjs/pdf.worker.min.js", "manifest.webmanifest"];
 // Content scripts and PDFs (plain in development, *.enc when published) are cached as they are fetched.
 

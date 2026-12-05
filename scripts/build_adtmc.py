@@ -124,9 +124,8 @@ def main():
         fname, pg = locate(page)
         return {"file": f"docs/adtmc/{fname}#page={pg}"}
 
-    notice = ("Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official "
-              "source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm "
-              "this is the current edition.")
+    notice = ("Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). "
+              "Use the protocols as your MTF's supervising medical officer directs.")
     docs = [dict(
         id="adtmc-pam-40-7-21", title="MEDCOM Pam 40-7-21: Algorithm-Directed Troop Medical Care",
         description=f"13 November 2019 · 292 pages · {len(protos)} screening protocols in {len(cats)} categories",

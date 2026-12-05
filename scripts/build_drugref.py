@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs" / "drug-ref"
 OUT = ROOT / "js" / "drugref.js"
-DRAFT = "68W_Reconciled_Drug_Reference_Rev5_DRAFT.pdf"
+DRAFT = "68W_Current_CPG_Reconciled_Drug_Reference_Rev5.pdf"
 PCC = "PCC_Drug_Cards_Antibiotics_PCC-SC-26.pdf"
 # Approval of the reconciled reference (Rev 5 file dated 18 Nov 2026), confirmed by the user on 19 Nov 2026:
 # approved by a medical authority (medical director or equivalent) for this use, as-is.
@@ -41,6 +41,47 @@ HOLD_EXTRA = {
     "OXYGEN": "Its transport SpO2 target differs from SMOG FY27 (01 Oct 2026) and TCCC 2026; this is being reconciled.",
     "PROMETHAZINE": "The PCC Guidelines (CPG 91, Jun 2023 rapid update) removed the promethazine recommendation, and TCCC 2026 does not include it.",
 }
+# ---- Medical authority rulings on the approval checklist (reviewed 05 Dec 2026). Item numbers refer to that checklist. ----
+RULINGS_DATE = "05 Dec 2026"
+REMOVE = {"ACTIVATED CHARCOAL"}                                   # 1.12
+APPROVED_AS_IS = {"ATROPINE": "1.12", "FREEZE-DRIED PLASMA": "1.12", "NITROGLYCERIN": "1.12", "GLUCAGON": "1.12"}
+CITATION = {"EPINEPHRINE": "Dosing citation: SMOG FY27, Epinephrine, pp. 134\u2013137 (the card's doses agree with SMOG; ruling 2.4)."}
+INFO_ONLY = {"MORPHINE SULFATE"}                                   # 1.4
+OVERRIDES = ROOT / "content" / "drug-overrides.json"            # word-for-word source dosing per ruling (checked below)
+SOURCES = {
+    "tccc": ("TCCC Guidelines (01 May 2026)", lambda pg: (ROOT / "docs/guidelines/TCCC_Guidelines_May_2026.pdf", pg)),
+    "pcc": ("PCC Guidelines (JTS CPG 91)", lambda pg: (ROOT / "docs/cpg/CPG_PCC_Guidelines.pdf", pg)),
+    "smog": ("SMOG FY27 (01 Oct 2026)", lambda pg: (ROOT / "docs/smog" / ("FY27_SMOG_part1.pdf" if pg <= 99 else "FY27_SMOG_part2.pdf" if pg <= 196 else "FY27_SMOG_part3.pdf"),
+                                                   pg if pg <= 99 else pg - 99 if pg <= 196 else pg - 196)),
+}
+KEEP_CARD_FIELDS = [("POTENTIAL SIDE EFFECTS", "Potential side effects (reference card)"), ("DRUG INTERACTIONS", "Drug interactions (reference card)"),
+                    ("ONSET / PEAK / DURATION", "Onset / peak / duration (reference card)")]
+
+
+def load_overrides():
+    """Rulings that replace or add card content with verbatim source text; every quote is verified on its page."""
+    if not OVERRIDES.exists():
+        return {}
+    data = json.loads(OVERRIDES.read_text())["drugs"]
+    norm_ = lambda t: re.sub(r"\s+", " ", t).strip()
+    for name, o in data.items():
+        for f in o["fields"]:
+            pdf, pg = SOURCES[f["doc"]][1](int(f["page"]))
+            page = norm_(run("pdftotext", "-layout", "-f", str(pg), "-l", str(pg), str(pdf), "-"))
+            if norm_(f["quote"]) not in page:
+                raise SystemExit(f"{name}: quote not found on {f['doc']} p. {f['page']}: {f['quote'][:70]}")
+            if re.search(r"\b(of|to|at|a|an|the|than|by|is|be|from|with|and|or)[\s,]*$", norm_(f["quote"]), re.I):
+                raise SystemExit(f"{name}: quote ends mid-phrase: ...{f['quote'][-40:]}")
+    return data
+
+
+def override_details(o):
+    groups = {}
+    for f in o["fields"]:
+        groups.setdefault(f["heading"], []).append(f"\u201c{f['quote']}\u201d ({SOURCES[f['doc']][0]}, p. {f['page']})")
+    return [{"heading": h, "items": items} for h, items in groups.items()]
+
+
 FIELD_ORDER = [("INDICATION(S)", "Indication(s)"), ("ROUTE(S)", "Route(s)"),
                ("CONTRA-INDICATIONS / CONDITIONS", "Contraindications / conditions"), ("DOSAGE(S)", "Dosage(s)"),
                ("POTENTIAL SIDE EFFECTS", "Potential side effects"), ("DRUG INTERACTIONS", "Drug interactions"),
@@ -175,6 +216,7 @@ def mentions(folder, pattern_words):
 
 
 def main():
+    overrides = load_overrides()
     cards = parse_draft()
     verify_cards(cards)
     pccp = pcc_pages()
@@ -196,8 +238,15 @@ def main():
         rec["cls"] = rec["cls"] or facts.get("class", "")
         rec["extra"] = facts
 
+    for name in REMOVE:
+        drugs.pop(name, None)
+    for name, o in overrides.items():
+        if o.get("mode") == "new":
+            drugs[name] = dict(name=name, cls=o.get("class", ""), trade="", indication="", draft=None, pcc=None, extra={}, card=None)
+
     docs = []
     for d in sorted(drugs.values(), key=lambda x: x["name"]):
+        o = overrides.get(d["name"])
         words = [w for w in re.split(r"[ /()]+", d["name"]) if len(w) > 3 and w not in {"ACID", "SULFATE", "BROMIDE", "GLUCONATE"}]
         words = [d["name"].split(" (")[0]] if d["name"] in {"TRANEXAMIC ACID (TXA)", "FREEZE-DRIED PLASMA"} else words
         # Cross-link to CPGs/ICTL tasks that mention the drug by name (skipped for oxygen: mentioned almost everywhere).
@@ -218,12 +267,22 @@ def main():
             blob = " ".join(card["fields"].values())
             m = HOLD_PATTERN.search(blob)
             hold = HOLD_EXTRA.get(d["name"]) or (f"The card is not fully reconciled (\u201c{m.group(0)}\u201d)." if m else None)
-        approved = bool(card) and DOSES_APPROVED and not hold
-        if approved:
+        if d["name"] in APPROVED_AS_IS or (o and o.get("mode") in ("replace", "add", "new")):
+            hold = None
+        approved = (bool(card) or bool(o)) and DOSES_APPROVED and not hold
+        if o and o.get("mode") in ("replace", "new"):
+            details.extend(override_details(o))
+            if card:
+                details.extend({"heading": h, "text": strip_refs(card["fields"][k])} for k, h in KEEP_CARD_FIELDS)
+        elif approved:
             for key, heading in FIELD_ORDER:
                 details.append({"heading": heading, "text": strip_refs(card["fields"][key])})
         elif d["indication"]:
             details.append({"heading": "Indication(s)", "text": strip_refs(d["indication"])})
+        if o and o.get("mode") == "add":
+            details.extend(override_details(o))
+        if d["name"] in CITATION:
+            details.append({"heading": "Citation", "text": CITATION[d["name"]]})
         if d["extra"].get("indication") and not approved and not d["card"]:
             # PCC card text only on PCC-only entries; never mixed into reference cards (not part of the approval).
             details.append({"heading": "PCC card", "text": d["extra"]["indication"]})
@@ -233,15 +292,20 @@ def main():
             description=" · ".join(x for x in [d["cls"], d["trade"]] if x) or "Antibiotic (PCC card)",
             section="Medications A–Z", type="RX" if approved else "INDEX", refOnly=True, meta=meta, details=details,
             approvedDoses=approved,
-            noticeLabel=("Approved reference." if approved else "Dose held." if hold else "Index only."),
-            notice=(f"Card content approved by {APPROVAL['by']} on {APPROVAL['date']} ({APPROVAL['version']}). "
+            noticeLabel=("For information only." if approved and d["name"] in INFO_ONLY else
+                         "Approved reference." if approved else "Dose held." if hold else "Index only."),
+            notice=(f"Dosing quoted word for word from {SOURCES[o['source']][0]} per the medical authority's ruling (item {o['item']}, "
+                    f"{RULINGS_DATE}). Verify drug, concentration, dose, volume and route before every administration, and follow "
+                    "local protocol, credentialing and medical direction." if approved and o and o.get("mode") in ("replace", "new") else
+                    f"Card content approved by {APPROVAL['by']} on {APPROVAL['date']} ({APPROVAL['version']}). "
                     "Verify drug, concentration (mg/mL), dose, volume and route before every administration, and follow "
                     "local protocol, formulary, credentialing and medical direction." if approved else
                     f"{hold} Dosing and administration details for this drug are withheld until it is resolved. "
                     "Follow your approved local protocol and medical direction." if hold else
                     "This drug appears only on the PCC antibiotic cards, which were not part of the approved reference. "
                     "Dosing is not shown. Follow PCC guidelines, local protocol and medical direction."),
-            source=(f"68W Current CPG Reconciled Drug Reference (PCC card format), {d['draft']}, 18 Nov 2026; "
+            source=(f"{SOURCES[o['source']][0]} (see page numbers above); medical authority ruling {o['item']}, {RULINGS_DATE}." if approved and o and o.get("mode") in ("replace", "new") else
+                    f"68W Current CPG Reconciled Drug Reference (PCC card format), {d['draft']}, 18 Nov 2026; "
                     f"approved {APPROVAL['date']}. Bracketed source numbers in the card are omitted because the "
                     "reference does not define them." if approved else None),
             related=[f"cpg/cpg-{i}" for i in cpgs] + [f"ictl/{t}" for t in tasks],
@@ -250,22 +314,25 @@ def main():
     n_ok = sum(1 for d in docs if d.get("approvedDoses"))
     n_hold = sum(1 for d in docs if d["noticeLabel"] == "Dose held.")
     docs.append(dict(id="drugref-draft", title="68W Current CPG Reconciled Drug Reference (PCC card format)",
-        description=f"Approved {APPROVAL['date']} · 18 Nov 2026 file · {len(cards)} cards ({n_ok} published, {n_hold} held)", section="Card Sets", type="REF", refOnly=True,
-        meta=[["Approval", f"Approved by {APPROVAL['by']}, {APPROVAL['date']}"], ["File dated", "18 Nov 2026"],
-              ["Document marking", "Still printed \u201cDraft for clinical governance review\u201d"],
-              ["Revision", "Rev 4 (pages 1–17), Rev 5 (calcium gluconate card)"], ["Cards", f"{len(cards)}: {n_ok} published, {n_hold} held"]],
-        noticeLabel="Approved reference.", notice=f"Approved by {APPROVAL['by']} on {APPROVAL['date']}. Cards that are not fully reconciled, and the calcium gluconate card pending citation confirmation, are shown without doses. Verify concentration, dose and volume before every administration.",
+        description=f"Approved {APPROVAL['date']} · 18 Nov 2026 file · {len(cards)} cards", section="Card Sets", type="REF", refOnly=True,
+        file=f"docs/drug-ref/{DRAFT}",
+        meta=[["Approval", f"Approved by {APPROVAL['by']}, {APPROVAL['date']}; rulings {RULINGS_DATE}"], ["File dated", "18 Nov 2026"],
+              ["Document marking", "Printed \u201cDraft for clinical governance review\u201d; approved for use by the medical authority (ruling 2.7)"],
+              ["Revision", "Rev 4 (pages 1\u201317) and Rev 5 (calcium gluconate card); the approval covers both (ruling 2.8)"],
+              ["On this site", f"{n_ok} drugs with approved dosing, {n_hold} held"]],
+        noticeLabel="Approved reference.", notice=f"Approved by {APPROVAL['by']}. Where the medical authority ruled a newer source governs (TCCC 2026, SMOG FY27 or the PCC Guidelines), the drug's page shows that source's wording instead of the card. Verify concentration, dose and volume before every administration.",
         tags=["drug", "reference", "pcc"]))
     docs.append(dict(id="drugref-pcc-sc-26", title="PCC Antibiotic Medications cards (#PCC-SC-26)",
-        description=f"Prolonged Casualty Care provider cards · 04 Dec 2023 · {len(pccp)} antibiotics", section="Card Sets", type="PCC", refOnly=True,
+        description=f"Historical reference · Prolonged Casualty Care provider cards · 04 Dec 2023 · {len(pccp)} antibiotics", section="Card Sets", type="PCC", refOnly=True,
+        file=f"docs/drug-ref/{PCC}",
         meta=[["Card", "#PCC-SC-26"], ["Dated", "04 Dec 2023"], ["Drugs", str(len(pccp))]],
         related=["cpg/cpg-91"],
-        noticeLabel="Scope.", notice="Per the card: drug administration information is based solely on PCC Guidelines and should not be used for administering these medications for other purposes.",
+        noticeLabel="Historical reference.", notice="Posted as a historical reference (ruling 5.4). Its antibiotic list predates TCCC 2026, which now governs open-wound antibiotics for line 68Ws. Per the card, its information is based solely on PCC Guidelines.",
         tags=["pcc", "antibiotic", "cards"]))
     # Dose guard: only approved reference cards may carry doses.
     banned = re.compile(r"\b\d+(\.\d+)?\s?(mg|mcg|g|gm|ml|mL|units?|mEq|mg/kg|mcg/kg)\b", re.I)
     for d in docs:
-        if d.get("approvedDoses"):
+        if d.get("approvedDoses") or d["id"] in ("drugref-draft", "drugref-pcc-sc-26"):
             continue
         if True:
             blob = json.dumps(d)

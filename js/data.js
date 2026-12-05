@@ -32,59 +32,7 @@
  *   }
  */
 
-/*
- * Textbook chapter helper. When you get a chapter's PDF, put it in
- * docs/fieldcraft/ and add the path as the last argument, e.g.
- *   chapter(3, "Pharmacology", 33, ["drugs"], "docs/fieldcraft/ch03-pharmacology.pdf")
- */
-function chapter(num, title, page, tags = [], file) {
-  return {
-    id: "pt1-ch" + String(num).padStart(2, "0"),
-    title: `Chapter ${num}: ${title}`,
-    description: `Combat Medic Specialist Fieldcraft, Part 1. Begins on textbook page ${page}.`,
-    section: "Part 1 · Limited Primary Care",
-    type: "CH " + num,
-    file,
-    tags: ["fieldcraft", "textbook", "limited primary care", ...tags]
-  };
-}
-
 window.RESOURCES = [
-  {
-    id: "fieldcraft",
-    featured: true,
-    title: "Combat Medic Specialist Fieldcraft",
-    tag: "Textbook",
-    icon: "▤",
-    art: "textbook",
-    summary: "The official 68W Combat Medic textbook from the Borden Institute (MEDCoE). It covers limited primary care through tactical combat casualty care in a 3-part, 30-chapter series.",
-    documents: [
-      {
-        id: "pt1-front-matter",
-        title: "Part 1 front matter & table of contents",
-        description: "Limited Primary Care, 1st edition (2023). Title page, dedication, contents, foreword, preface and introduction.",
-        section: "Part 1 · Limited Primary Care",
-        type: "PDF",
-        // PDFs are not published to the public repo. Once this file is hosted somewhere
-        // access-controlled, add  url: "https://..."  here. For local testing only, use:
-        // file: "docs/fieldcraft/fieldcraft-pt1-front-matter.pdf",
-        updated: "2023-03-14",
-        tags: ["borden", "medcoe", "contents", "foreword", "preface", "sebban"]
-      },
-      chapter(1, "Sick Call and Medical Documentation", 1, ["sick call", "documentation", "records", "charting"]),
-      chapter(2, "Infection, Asepsis, and Sterile Technique", 13, ["infection control", "asepsis", "sterile field", "ppe"]),
-      chapter(3, "Pharmacology", 33, ["drugs", "medications", "dosage"]),
-      chapter(4, "Medication Administration", 47, ["medications", "routes", "dosage"]),
-      chapter(5, "Injections", 93, ["im", "subq", "intradermal", "needles"]),
-      chapter(6, "Venipuncture", 147, ["blood draw", "iv", "vascular access", "phlebotomy"]),
-      chapter(7, "Eyes, Ears, Nose, and Throat Primary Care", 157, ["eent", "ent", "eye", "ear", "throat"]),
-      chapter(8, "Respiratory Primary Care", 175, ["respiratory", "lungs", "breathing", "airway"]),
-      chapter(9, "Abdominal Primary Care", 183, ["abdomen", "gi", "gastrointestinal"]),
-      chapter(10, "Orthopedics Primary Care", 199, ["ortho", "musculoskeletal", "splint", "sprain", "fracture"]),
-      chapter(11, "Basic Wound Care", 241, ["wounds", "laceration", "dressing", "suture"]),
-      chapter(12, "Skin Diseases Primary Care", 261, ["dermatology", "skin", "rash", "blisters"])
-    ]
-  },
   {
     id: "ictl",
     title: "68W ICTLs",

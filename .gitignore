@@ -38,3 +38,6 @@ APPROVAL_LIST_EMAIL.html
 
 # Encrypted site build output (published by the GitHub workflow, never committed)
 _site/
+!docs/drug-ref/68W_Current_CPG_Reconciled_Drug_Reference_Rev5.pdf
+!docs/drug-ref/PCC_Drug_Cards_Antibiotics_PCC-SC-26.pdf
+APPROVALS_RECORD.md

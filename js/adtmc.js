@@ -25,7 +25,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol A-1, page 19.",
   "related": [],
@@ -66,7 +66,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol A-2, page 21.",
   "related": [],
@@ -107,7 +107,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol A-3, page 23.",
   "related": [],
@@ -149,7 +149,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol A-4, page 25.",
   "related": [],
@@ -191,7 +191,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol A-5, page 27.",
   "related": [],
@@ -232,7 +232,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-1, page 29.",
   "related": [
@@ -274,7 +274,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-2, page 31.",
   "related": [
@@ -316,7 +316,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-3, page 33.",
   "related": [
@@ -358,7 +358,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-4, page 35.",
   "related": [
@@ -400,7 +400,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-5, page 37.",
   "related": [
@@ -442,7 +442,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-6, page 39.",
   "related": [
@@ -484,7 +484,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-7, page 41.",
   "related": [
@@ -525,7 +525,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-8, page 43.",
   "related": [
@@ -567,7 +567,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-9, page 45.",
   "related": [
@@ -609,7 +609,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-10, page 47.",
   "related": [
@@ -651,7 +651,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol B-11, page 49.",
   "related": [
@@ -694,7 +694,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-1, page 51.",
   "related": [],
@@ -734,7 +734,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-2, page 53.",
   "related": [],
@@ -773,7 +773,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-3, page 55.",
   "related": [],
@@ -814,7 +814,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-4, page 57.",
   "related": [],
@@ -856,7 +856,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-5, page 59.",
   "related": [],
@@ -895,7 +895,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-6, page 61.",
   "related": [],
@@ -936,7 +936,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol C-7, page 63.",
   "related": [],
@@ -975,7 +975,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol D-1, page 65.",
   "related": [
@@ -1017,7 +1017,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol D-2, page 67.",
   "related": [
@@ -1059,7 +1059,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol E-1, page 69.",
   "related": [],
@@ -1100,7 +1100,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol E-2, page 71.",
   "related": [],
@@ -1143,7 +1143,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol E-3, page 73.",
   "related": [],
@@ -1184,7 +1184,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol E-4, page 75.",
   "related": [],
@@ -1225,7 +1225,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol F-1, page 77.",
   "related": [
@@ -1268,7 +1268,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol F-2, page 79.",
   "related": [
@@ -1309,7 +1309,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol F-3, page 81.",
   "related": [
@@ -1353,7 +1353,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol F-4, page 83.",
   "related": [
@@ -1395,7 +1395,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol F-5, page 85.",
   "related": [
@@ -1439,7 +1439,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol F-6, page 87.",
   "related": [
@@ -1483,7 +1483,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol G-1, page 90.",
   "related": [],
@@ -1522,7 +1522,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol G-2, page 92.",
   "related": [],
@@ -1562,7 +1562,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol H-1, page 94.",
   "related": [
@@ -1607,7 +1607,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol H-2, page 96.",
   "related": [
@@ -1649,7 +1649,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol H-3, page 98.",
   "related": [
@@ -1695,7 +1695,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol H-4, page 100.",
   "related": [
@@ -1738,7 +1738,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol I-1, page 102.",
   "related": [
@@ -1780,7 +1780,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol I-2, page 104.",
   "related": [
@@ -1822,7 +1822,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol I-3, page 106.",
   "related": [
@@ -1866,7 +1866,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol I-4, page 108.",
   "related": [
@@ -1911,7 +1911,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol I-5, page 110.",
   "related": [
@@ -1955,7 +1955,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol I-6, page 111.",
   "related": [
@@ -1998,7 +1998,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-1, page 112.",
   "related": [
@@ -2043,7 +2043,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-2, page 114.",
   "related": [
@@ -2084,7 +2084,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-3, page 116.",
   "related": [
@@ -2130,7 +2130,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-4, page 118.",
   "related": [
@@ -2173,7 +2173,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-5, page 120.",
   "related": [
@@ -2215,7 +2215,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-6, page 122.",
   "related": [
@@ -2259,7 +2259,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-7, page 124.",
   "related": [
@@ -2303,7 +2303,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-8, page 126.",
   "related": [
@@ -2352,7 +2352,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-9, page 128.",
   "related": [
@@ -2393,7 +2393,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-10, page 130.",
   "related": [
@@ -2437,7 +2437,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-11, page 132.",
   "related": [
@@ -2480,7 +2480,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-12, page 134.",
   "related": [
@@ -2522,7 +2522,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-13, page 136.",
   "related": [
@@ -2566,7 +2566,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-14, page 138.",
   "related": [
@@ -2608,7 +2608,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-15, page 140.",
   "related": [
@@ -2651,7 +2651,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-16, page 142.",
   "related": [
@@ -2693,7 +2693,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-17, page 144.",
   "related": [
@@ -2736,7 +2736,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol J-18, page 146.",
   "related": [
@@ -2778,7 +2778,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-1, page 148.",
   "related": [
@@ -2830,7 +2830,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-2, page 150.",
   "related": [],
@@ -2869,7 +2869,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-3, page 152.",
   "related": [],
@@ -2909,7 +2909,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-4, page 154.",
   "related": [],
@@ -2950,7 +2950,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-5, page 155.",
   "related": [],
@@ -2989,7 +2989,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-6, page 156.",
   "related": [],
@@ -3030,7 +3030,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol K-7, page 158.",
   "related": [],
@@ -3072,7 +3072,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-1, page 160.",
   "related": [],
@@ -3112,7 +3112,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-2, page 162.",
   "related": [],
@@ -3152,7 +3152,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-3, page 164.",
   "related": [],
@@ -3192,7 +3192,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-4, page 166.",
   "related": [],
@@ -3232,7 +3232,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-5, page 167.",
   "related": [],
@@ -3272,7 +3272,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-6, page 168.",
   "related": [],
@@ -3312,7 +3312,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-7, page 169.",
   "related": [],
@@ -3353,7 +3353,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-8, page 170.",
   "related": [],
@@ -3394,7 +3394,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-9, page 171.",
   "related": [],
@@ -3435,7 +3435,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-10, page 172.",
   "related": [],
@@ -3475,7 +3475,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-11, page 173.",
   "related": [],
@@ -3515,7 +3515,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol L-12, page 174.",
   "related": [],
@@ -3557,7 +3557,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol M-1, page 175.",
   "related": [],
@@ -3597,7 +3597,7 @@ window.ADTMC_DOCUMENTS = [
     "MEDCOM Pam 40-7-21 (13 Nov 2019)"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, Appendix B (Screener's Manual), protocol M-2, page 176.",
   "related": [],
@@ -3646,7 +3646,7 @@ window.ADTMC_DOCUMENTS = [
     "86 in 13 categories"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019.",
   "tags": [
@@ -3675,7 +3675,7 @@ window.ADTMC_DOCUMENTS = [
     "9"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 9.",
   "tags": [
@@ -3702,7 +3702,7 @@ window.ADTMC_DOCUMENTS = [
     "11"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 11.",
   "tags": [
@@ -3729,7 +3729,7 @@ window.ADTMC_DOCUMENTS = [
     "177"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 177.",
   "tags": [
@@ -3756,7 +3756,7 @@ window.ADTMC_DOCUMENTS = [
     "225"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 225.",
   "tags": [
@@ -3783,7 +3783,7 @@ window.ADTMC_DOCUMENTS = [
     "229"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 229.",
   "tags": [
@@ -3810,7 +3810,7 @@ window.ADTMC_DOCUMENTS = [
     "235"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 235.",
   "tags": [
@@ -3837,7 +3837,7 @@ window.ADTMC_DOCUMENTS = [
     "246"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 246.",
   "tags": [
@@ -3864,7 +3864,7 @@ window.ADTMC_DOCUMENTS = [
     "253"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 253.",
   "tags": [
@@ -3891,7 +3891,7 @@ window.ADTMC_DOCUMENTS = [
     "273"
    ]
   ],
-  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Posted after the project owner confirmed with an official source that it is publicly available. Use the protocols as your MTF's supervising medical officer directs, and confirm this is the current edition.",
+  "notice": "Opens MEDCOM Pam 40-7-21 (13 Nov 2019) at this page. Public posting approved by the release authority (05 Dec 2026). Use the protocols as your MTF's supervising medical officer directs.",
   "noticeLabel": "Official publication.",
   "source": "MEDCOM Pam 40-7-21, Algorithm-Directed Troop Medical Care, 13 November 2019, page 273.",
   "tags": [

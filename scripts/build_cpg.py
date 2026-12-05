@@ -163,7 +163,8 @@ def main():
                     + summary_details,
             summarized=bool(summ),
             notice=(f"Published {c['date']}" + (f", with rapid updates through {latest(c['updates'])}" if c["updates"] else "")
-                    + f". JTS revises its CPGs. Before relying on this one, find CPG ID {c['id']} in the JTS CPG library and confirm you have the current version."),
+                    + ". Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced."),
+            noticeLabel="Current version.",
             source=f"Joint Trauma System Clinical Practice Guideline, {c['title']} (CPG ID: {c['id']}), {c['date']}.",
             related=[f"ictl/{t.lower()}" for t in related],
             tags=["cpg", "jts", f"cpg {c['id']}", f"cpg{c['id']}", "pfc" if pfc else "prehospital"] + words,

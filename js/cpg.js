@@ -78,7 +78,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 13 Jan 2017. JTS revises its CPGs. Before relying on this one, find CPG ID 57 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 13 Jan 2017. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Burn Wound Management in Prolonged Field Care (CPG ID: 57), 13 Jan 2017.",
   "related": [],
   "tags": [
@@ -170,7 +171,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 28 Dec 2016. JTS revises its CPGs. Before relying on this one, find CPG ID 58 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 28 Dec 2016. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Crush Syndrome - Prolonged Field Care (CPG ID: 58), 28 Dec 2016.",
   "related": [],
   "tags": [
@@ -259,6 +261,7 @@ window.CPG_DOCUMENTS = [
    {
     "heading": "Notes on this edition",
     "items": [
+     "Medical authority ruling (05 Dec 2026): for the oxygen target, use TCCC 2026 (Tactical Field Care, section 5) rather than this CPG's printed oxygenation goal, which this summary leaves out.",
      "The SpO2 goal in the Appendix A Standard Analgesia column (p. 8), added in the SAVeO2 update, is printed as a minimum, but the trial it footnotes is about avoiding excessive oxygen, and the parenthesis around it is never closed. Confirm the intended oxygen target with the current JTS version before relying on it.",
      "The oxygen saturation goal in this CPG (p. 8) differs from the targets in the TBI PFC CPG (TBI PFC CPG, pp. 6–7).",
      "Appendix A (p. 8) and Appendix D (p. 12) give different acetaminophen content and different dosing intervals for Percocet.",
@@ -270,7 +273,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 11 May 2017, with rapid updates through 01 Sep 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 61 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 11 May 2017, with rapid updates through 01 Sep 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Analgesia and Sedation Management during Prolonged Field Care (CPG ID: 61), 11 May 2017.",
   "related": [
    "ictl/081-000-0108"
@@ -363,7 +367,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 24 Jul 2017. JTS revises its CPGs. Before relying on this one, find CPG ID 62 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 24 Jul 2017. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Acute Traumatic Wound Management in the Prolonged Field Care Setting (CPG ID: 62), 24 Jul 2017.",
   "related": [],
   "tags": [
@@ -462,7 +467,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 06 Dec 2017, with rapid updates through Apr 2024. JTS revises its CPGs. Before relying on this one, find CPG ID 63 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 06 Dec 2017, with rapid updates through Apr 2024. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Traumatic Brain Injury Management in Prolonged Field Care (CPG ID: 63), 06 Dec 2017.",
   "related": [],
   "tags": [
@@ -553,7 +559,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 01 Dec 2017. JTS revises its CPGs. Before relying on this one, find CPG ID 66 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 01 Dec 2017. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Ocular Injuries and Vision-Threatening Conditions in Prolonged Field Care (CPG ID: 66), 01 Dec 2017.",
   "related": [],
   "tags": [
@@ -644,7 +651,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 22 Jul 2018. JTS revises its CPGs. Before relying on this one, find CPG ID 70 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 22 Jul 2018. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Nursing Intervention in Prolonged Field Care (CPG ID: 70), 22 Jul 2018.",
   "related": [],
   "tags": [
@@ -733,7 +741,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 13 Nov 2018. JTS revises its CPGs. Before relying on this one, find CPG ID 72 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 13 Nov 2018. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Documentation in Prolonged Field Care (CPG ID: 72), 13 Nov 2018.",
   "related": [],
   "tags": [
@@ -833,7 +842,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 01 Oct 2018, with rapid updates through 01 Sep 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 73 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 01 Oct 2018, with rapid updates through 01 Sep 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Damage Control Resuscitation (DCR) in Prolonged Field Care (PFC) (CPG ID: 73), 01 Oct 2018.",
   "related": [],
   "tags": [
@@ -932,7 +942,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 28 Oct 2020, with rapid updates through 01 Sep 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 83 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 28 Oct 2020, with rapid updates through 01 Sep 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Sepsis Management in Prolonged Field Care (CPG ID: 83), 28 Oct 2020.",
   "related": [],
   "tags": [
@@ -1035,7 +1046,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 21 Dec 2021, with rapid updates through Jun 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 91 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 21 Dec 2021, with rapid updates through Jun 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Prolonged Casualty Care Guidelines (CPG ID: 91), 21 Dec 2021.",
   "related": [
    "ictl/081-000-1020",
@@ -1140,7 +1152,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 30 Oct 2020, with rapid updates through Jun 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 82 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 30 Oct 2020, with rapid updates through Jun 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Prehospital Blood Transfusion (CPG ID: 82), 30 Oct 2020.",
   "related": [
    "ictl/081-000-1025"
@@ -1246,7 +1259,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 27 Dec 2021, with rapid updates through 01 Sep 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 92 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 27 Dec 2021, with rapid updates through 01 Sep 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Mechanical Ventilation Basics (CPG ID: 92), 27 Dec 2021.",
   "related": [],
   "tags": [
@@ -1336,7 +1350,8 @@ window.CPG_DOCUMENTS = [
    }
   ],
   "summarized": true,
-  "notice": "Published 19 Sep 2023. JTS revises its CPGs. Before relying on this one, find CPG ID 94 in the JTS CPG library and confirm you have the current version.",
+  "notice": "Published 19 Sep 2023. Confirmed as the current JTS version by the medical authority (05 Dec 2026). JTS revises its CPGs, so re-check when a new edition is announced.",
+  "noticeLabel": "Current version.",
   "source": "Joint Trauma System Clinical Practice Guideline, Telemedicine Guidance in the Deployed Setting (CPG ID: 94), 19 Sep 2023.",
   "related": [
    "ictl/081-68w-0167"
