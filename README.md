@@ -2,7 +2,8 @@
 
 Medical readiness resource hub for 68W Combat Medic Specialists. It is a static web app (HTML, CSS and JavaScript) with no build step, and it works on desktop and phone.
 
-**Live site:** https://keegantsmith-cs.github.io/68w-sustainment/
+**Live site:** https://caarng68wsustainment.org (class password required)  
+**Trainer Tracker:** https://caarng68wsustainment.org/tracker/
 
 Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -11,7 +12,7 @@ Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 cd 68w-sustainment
 python3 -m http.server 8000
 ```
-Then open http://localhost:8000. You can also upload the folder to any static host, such as GitHub Pages, Netlify or an internal SharePoint/IIS web server.
+Then open http://localhost:8000. Locally, the plain files load with no password, for development. The live site is published only by the GitHub workflow, encrypted (see **Class password** below). Don't upload this folder to a web host by hand: that would publish the unencrypted files.
 
 ## Add content
 1. Put the file in the matching folder: `docs/fieldcraft`, `docs/ictl`, `docs/adtmc`, `docs/cpg`, `docs/drug-ref`, `docs/field-care` or `docs/guidelines`.
@@ -62,7 +63,7 @@ Both scripts also link each entry to the ICTL tasks that cite it. If the ADTMC P
 The build checks every published field word for word against its PDF page. It fails if page header or footer text slips into a card, or if dose-like text appears in any entry that isn't approved.
 
 ## Trainer Tracker (trainers only)
-`/tracker/` (for example https://keegantsmith-cs.github.io/68w-sustainment/tracker/) is a separate page for trainers to track trainees through the ICTL tasks. It isn't linked from the medic-facing site.
+`/tracker/` (https://caarng68wsustainment.org/tracker/) is a separate page for trainers to track trainees through the ICTL tasks. It isn't linked from the medic-facing site.
 
 - **Privacy:** data is stored only in the trainer's browser, encrypted with a passphrase the trainer sets (there's no recovery if it's forgotten). Nothing is sent anywhere or saved in this repository.
 - **Trainee IDs:** trainees are identified only by initials plus the last 3 digits of their DoD ID, for example `AB-123`.
@@ -89,3 +90,19 @@ The published site is **encrypted**. Every PDF and content file is unreadable wi
 The workflow also runs on every push to `main`, keeping the current password. Locally, `python3 -m http.server` serves the plain files with no password, for development. To test the encrypted build, run `CLASS_PASSWORD=... node scripts/encrypt-site.mjs` and serve `_site/`.
 
 **Limits:** copies a student already downloaded, or a phone cached for offline use, stay readable with the password they were opened with. Anyone who knows the current password can share it.
+
+## Domain and hosting
+- **Address:** `caarng68wsustainment.org`, registered at GoDaddy and served by GitHub Pages over HTTPS (Enforce HTTPS is on).
+- **Publishing:** Settings → Pages → Source is **GitHub Actions**. The workflow writes the `CNAME` on every publish from the `CUSTOM_DOMAIN` variable. This source repository is private.
+- **DNS at GoDaddy:**
+
+| Type | Name | Value |
+|---|---|---|
+| A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+| AAAA | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+| CNAME | `www` | `keegantsmith-cs.github.io` |
+| TXT | `_github-pages-challenge-keegantsmith-cs` | GitHub domain verification (keep) |
+| NS | `@` | GoDaddy name servers (keep) |
+
+- **Keep auto-renew on** for the domain. If it lapses, someone else could register it.
+- **Certificate problems:** check that GitHub's DNS check passes, that there are no extra `@` records or domain forwarding, and that any CAA records allow `letsencrypt.org`. Then clear and re-save the custom domain in Settings → Pages.

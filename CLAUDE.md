@@ -1,6 +1,6 @@
 # 68W Sustainment — project guide for Claude
 
-A static web app (no build step) for US Army 68W Combat Medic sustainment training. It's published on GitHub Pages as an encrypted build (class password); this source repository is private.
+A static web app (no build step) for US Army 68W Combat Medic sustainment training. It's published at https://caarng68wsustainment.org (GitHub Pages, HTTPS, custom domain) as an encrypted build (class password); this source repository is private.
 
 ## Layout
 - `js/data.js`: ALL content (resources, documents, textbook chapters). Most changes happen here.
