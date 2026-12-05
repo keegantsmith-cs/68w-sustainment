@@ -44,6 +44,7 @@
     const nav = document.querySelector(".bottom-nav"), acts = document.querySelector(".top-actions");
     nav.style.display = "none"; acts.style.display = "none";
     app.innerHTML = `<div class="view"><section class="gate">
+        <img class="gate-logo" src="assets/logo-192.png" alt="U.S. Army 68W Medic">
         <p class="eyebrow">Class access</p>
         <h1>Enter the class password</h1>
         <p class="meta">${info.label ? info.label.replace(/[<>&"]/g, "") + " · " : ""}Your instructor will give you the password for this class.</p>
