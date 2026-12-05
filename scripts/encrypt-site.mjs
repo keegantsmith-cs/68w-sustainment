@@ -18,7 +18,7 @@ import { webcrypto as crypto } from "node:crypto";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "_site");
-const PASSWORD = process.env.CLASS_PASSWORD || "";
+const PASSWORD = (process.env.CLASS_PASSWORD || "").trim();   // the browser trims what students type, too
 const LABEL = (process.env.CLASS_LABEL || "").slice(0, 60);
 if (PASSWORD.length < 8) {
   console.error("CLASS_PASSWORD is missing or shorter than 8 characters. Set it in GitHub: Settings > Secrets and variables > Actions.");

@@ -33,7 +33,7 @@
   }
 
   async function unwrap(info, password) {
-    const base = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
+    const base = await crypto.subtle.importKey("raw", enc.encode(String(password).trim()), "PBKDF2", false, ["deriveKey"]);
     const kek = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: unb64(info.salt), iterations: info.iterations, hash: "SHA-256" },
       base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
     return new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(info.iv) }, kek, unb64(info.wrapped)));
@@ -63,7 +63,11 @@
           try { localStorage.setItem(KEY_STORE, JSON.stringify({ id: info.id, key: b64(raw) })); } catch {}
           nav.style.display = ""; acts.style.display = "";
           resolve(await importRaw(raw));
-        } catch {
+        } catch (x) {
+          if (!x || x.name !== "OperationError") {          // not a wrong password: say what actually went wrong
+            err.textContent = "Something went wrong checking the password. Reload the page and try again.";
+            btn.disabled = false; return;
+          }
           await new Promise((r) => setTimeout(r, 1200));
           err.textContent = "That password isn't right. Check with your instructor.";
           btn.disabled = false; f.reset(); f.pw.focus();
@@ -80,8 +84,22 @@
     return askPassword(info);
   }
 
+  function needHttps() {
+    const https = "https://" + location.host + location.pathname + location.search + location.hash;
+    app.innerHTML = `<div class="view"><section class="gate">
+        <p class="eyebrow">Secure connection needed</p>
+        <h1>Open the secure address</h1>
+        <p class="meta">This site only works over a secure (https) connection.</p>
+        <p style="margin:18px 0"><a class="btn" href="${https.replace(/"/g, "")}">Go to the secure site</a></p>
+        <p class="meta">If that page doesn't open yet, the site's security certificate is still being set up. Try again later.</p>
+      </section></div>`;
+  }
+
   async function start() {
     const info = await keyInfo();
+    if (info && !(window.isSecureContext && window.crypto && crypto.subtle)) {
+      return needHttps();
+    }
     if (!info) {                                          // development: plain files
       for (const s of [...DATA, ...APP]) await loadSrc(s);
       return;
