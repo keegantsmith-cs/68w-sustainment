@@ -37,9 +37,9 @@
       "quote": "Elevate head of bed (HOB) 30°–60°."
     },
     {
-      "text": "Impending herniation (e.g., an unresponsive patient with one dilated pupil, or Cushing's triad) is the only exception to avoiding hyperventilation. Ventilate to the CPG's herniation EtCO2 target for no more than 20 minutes, assess the response (pupils, GCS), and seek expert consultation immediately.",
+      "text": "Impending herniation (e.g., an unresponsive patient with one dilated pupil, or Cushing's triad) is the only exception to avoiding hyperventilation: ventilate to an EtCO2 target of 35 mmHg for no more than 20 minutes, assess the response (pupils, GCS), and seek expert consultation immediately.",
       "page": 7,
-      "quote": "ventilate the patient for no more than 20 minutes"
+      "quote": "ventilate the patient for no more than 20 minutes to an EtCO2 target of 35mmHg"
     },
     {
       "text": "Best: osmotic therapy by peripheral IV/IO. Hypertonic saline is preferred over mannitol. Seek more medical direction as soon as possible and evacuate to neurosurgical care at the earliest opportunity. Get a telemedicine consult (ideally critical care or neurocritical care) before exceeding the CPG's limit on hypertonic saline boluses (see its sodium management section).",
@@ -68,7 +68,7 @@
   ],
   "editionNotes": [
     "The head-of-bed angle in the ICP section (p. 7) differs from the Appendix E summary table (p. 20); the transport sections (pp. 11, 21) give only a minimum angle.",
-    "The EtCO2 target for suspected herniation (p. 7 and Appendix E, p. 20) equals the low end of the normal EtCO2 range set by the rapid update (pp. 1, 4, 6), even though p. 6 defines hyperventilation as falling below that range. Confirm the current herniation target with JTS.",
+    "The EtCO2 target for suspected herniation (p. 7 and Appendix E, p. 20) equals the low end of the normal range set by the rapid update. Medical authority ruling (05 Dec 2026): the CPG's printed herniation target is correct and is shown in this summary.",
     "The systolic BP target in the hemodynamic section (p. 5) differs from the minimum BP in the ICP section (p. 7), the Appendix E table (p. 20) and the performance-improvement metrics (p. 12).",
     "The blood glucose goal is a single value in the body text (p. 11) but a range in the Appendix E table (p. 21), and the two list the treatment options in a different order.",
     "The rapid update note (p. 1) lists one SpO2 target, while the body (pp. 6–7) and Appendix E (p. 20) add a higher target for ventilated patients as a PFC safety buffer. It is not clear whether bag-valve-mask ventilation in the Minimum airway row (p. 6) counts as ventilatory support."
