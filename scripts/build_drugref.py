@@ -62,12 +62,15 @@ def load_overrides():
     """Rulings that replace or add card content with verbatim source text; every quote is verified on its page."""
     if not OVERRIDES.exists():
         return {}
-    data = json.loads(OVERRIDES.read_text())["drugs"]
+    data = json.loads(OVERRIDES.read_text())["drugs"]   # entries under "pending" (awaiting a ruling) are ignored
     norm_ = lambda t: re.sub(r"\s+", " ", t).strip()
     for name, o in data.items():
         for f in o["fields"]:
             pdf, pg = SOURCES[f["doc"]][1](int(f["page"]))
-            page = norm_(run("pdftotext", "-layout", "-f", str(pg), "-l", str(pg), str(pdf), "-"))
+            crop = []   # SMOG prints adult and pediatric columns side by side: verify within the named column
+            if f.get("crop"):
+                c = f["crop"]; crop = ["-x", str(c["x"]), "-y", str(c["y"]), "-W", str(c["W"]), "-H", str(c["H"])]
+            page = norm_(run("pdftotext", "-layout", *crop, "-f", str(pg), "-l", str(pg), str(pdf), "-"))
             if norm_(f["quote"]) not in page:
                 raise SystemExit(f"{name}: quote not found on {f['doc']} p. {f['page']}: {f['quote'][:70]}")
             if re.search(r"\b(of|to|at|a|an|the|than|by|is|be|from|with|and|or)[\s,]*$", norm_(f["quote"]), re.I):
@@ -252,6 +255,8 @@ def main():
         # Cross-link to CPGs/ICTL tasks that mention the drug by name (skipped for oxygen: mentioned almost everywhere).
         if d["name"] == "OXYGEN":
             words = []
+        if d["name"] == "HYPERTONIC SALINE":
+            words = ["hypertonic"]          # "saline" alone matches nearly every document
         cpgs = sorted(i for i, p in cpg_ids.items() if p in mentions(ROOT / "docs" / "cpg", words))
         tasks = sorted(re.match(TASK_RE, p.name).group(0).lower() for p in mentions(ROOT / "docs" / "ictl", words) if re.match(TASK_RE, p.name))
         sources = ([f"68W Current CPG Reconciled Drug Reference, {d['draft']}"] if d["draft"] else []) + \
