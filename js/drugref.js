@@ -246,7 +246,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Calcium Gluconate",
   "description": "Calcium salt / electrolyte replacement · Calcium Gluconate Injection (product-specific; no single standard trade name).",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -264,8 +264,22 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
-    "heading": "Indication(s)",
-    "text": "Hemorrhagic shock with citrated blood-product resuscitation; prevention or treatment of hypocalcemia under JTS/local blood-transfusion protocol."
+    "heading": "Dosage(s)",
+    "items": [
+     "“If blood products are transfused, administer one gram of calcium (30 ml of 10% calcium gluconate or 10 ml of 10% calcium chloride) IV/IO after the first transfused product.” (TCCC Guidelines (01 May 2026), p. 7)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Extravasation injury, local irritation, bradycardia/hypotension with rapid administration, and hypercalcemia; monitor ECG and hemodynamics as available."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Incompatible with administration through the same line as blood products. Use dedicated/secondary access and local compatibility guidance."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "IV/IO effect is rapid; reassess clinically and with ionized calcium when capability is available."
    },
    {
     "heading": "Listed in",
@@ -274,10 +288,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its source citation (DCR CPG ID) is awaiting confirmation. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.11, 3.9; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.11, 3.9, 05 Dec 2026.",
   "related": [
    "cpg/cpg-58",
    "cpg/cpg-73",
@@ -303,6 +317,54 @@ window.DRUGREF_DOCUMENTS = [
    "salt",
    "electrolyte",
    "replacement"
+  ]
+ },
+ {
+  "id": "drug-cefadroxil",
+  "title": "Cefadroxil",
+  "description": "Cephalosporin antibiotic",
+  "section": "Medications A–Z",
+  "type": "RX",
+  "refOnly": true,
+  "meta": [
+   [
+    "Generic name",
+    "Cefadroxil"
+   ],
+   [
+    "Class",
+    "Cephalosporin antibiotic"
+   ]
+  ],
+  "details": [
+   {
+    "heading": "Open combat wounds",
+    "items": [
+     "“Antibiotics recommended for all open combat wounds and invasive procedures.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“If able to take PO meds:” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Cefadroxil 1 gram PO once a day.” (TCCC Guidelines (01 May 2026), p. 11)"
+    ]
+   },
+   {
+    "heading": "Penetrating eye trauma",
+    "items": [
+     "“If a penetrating eye injury is noted or suspected:” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Administer ceftriaxone 2g IV or IM, or cefadroxil 1g orally as soon as possible.” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   }
+  ],
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.14; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.14, 05 Dec 2026.",
+  "related": [],
+  "tags": [
+   "drug",
+   "medication",
+   "pharmacology",
+   "cefadroxil",
+   "cephalosporin",
+   "antibiotic"
   ]
  },
  {
@@ -449,6 +511,20 @@ window.DRUGREF_DOCUMENTS = [
     "text": "IM route may reduce equipment burden. Document dose, route, time, and prior antibiotics on DD Form 1380."
    },
    {
+    "heading": "TCCC 2026: Penetrating eye trauma",
+    "items": [
+     "“If a penetrating eye injury is noted or suspected:” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Administer ceftriaxone 2g IV or IM, or cefadroxil 1g orally as soon as possible.” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "TCCC 2026: Open combat wounds",
+    "items": [
+     "“Antibiotics recommended for all open combat wounds and invasive procedures.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“If unable to take PO meds (shock, unconsciousness):” (TCCC Guidelines (01 May 2026), p. 11)"
+    ]
+   },
+   {
     "heading": "Listed in",
     "items": [
      "68W Current CPG Reconciled Drug Reference, page 4 (Rev 4)",
@@ -480,34 +556,43 @@ window.DRUGREF_DOCUMENTS = [
  {
   "id": "drug-cephalexin",
   "title": "Cephalexin",
-  "description": "Antibiotic (PCC card)",
+  "description": "Cephalosporin antibiotic",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
     "Generic name",
     "Cephalexin"
+   ],
+   [
+    "Class",
+    "Cephalosporin antibiotic"
    ]
   ],
   "details": [
    {
-    "heading": "Listed in",
+    "heading": "Open combat wounds",
     "items": [
-     "PCC Antibiotic Medications card #PCC-SC-26 (04 Dec 2023), page 1"
+     "“Antibiotics recommended for all open combat wounds and invasive procedures.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“If able to take PO meds:” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Cefadroxil 1 gram PO once a day.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“OR Cephalexin 500mg PO every 6 hours (Alternative)” (TCCC Guidelines (01 May 2026), p. 11)"
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Index only.",
-  "notice": "This drug appears only on the PCC antibiotic cards, which were not part of the approved reference. Dosing is not shown. Follow PCC guidelines, local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.14; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.14, 05 Dec 2026.",
   "related": [],
   "tags": [
    "drug",
    "medication",
    "pharmacology",
-   "cephalexin"
+   "cephalexin",
+   "cephalosporin",
+   "antibiotic"
   ]
  },
  {
@@ -848,7 +933,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Ertapenem",
   "description": "Carbapenem antibiotic · Invanz",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -862,16 +947,53 @@ window.DRUGREF_DOCUMENTS = [
    [
     "Class",
     "Carbapenem antibiotic"
-   ],
-   [
-    "PCC card: used by",
-    "Combat Medics (CM)"
    ]
   ],
   "details": [
    {
+    "heading": "Scope",
+    "items": [
+     "“The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.” (SMOG FY27 (01 Oct 2026), p. 2)",
+     "“Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.” (SMOG FY27 (01 Oct 2026), p. 2)"
+    ]
+   },
+   {
     "heading": "Indication(s)",
-    "text": "Limited; not current first-line initial TCCC open-wound regimen"
+    "items": [
+     "“Used for infection control prophylaxis for traumatic open injuries and surgical prophylaxis” (SMOG FY27 (01 Oct 2026), p. 138)"
+    ]
+   },
+   {
+    "heading": "Contraindications / conditions",
+    "items": [
+     "“Hypersensitivity to any component of this product or to other drugs in the same class or in patients who have demonstrated anaphylactic reactions to other beta-lactams (e.g., penicillin and cephalosporins)” (SMOG FY27 (01 Oct 2026), p. 138)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Infection Control • IV / IO o 1 gram in 250 mL NS over 5 mins; single dose” (SMOG FY27 (01 Oct 2026), p. 138)",
+     "“Infection Prophylaxis • IV / IO o 1 gram in 250 mL NS over 5 mins; single dose” (SMOG FY27 (01 Oct 2026), p. 138)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Superinfection: prolonged use may result in fungal or bacterial superinfection (including C. Difficile)” (SMOG FY27 (01 Oct 2026), p. 138)",
+     "“CNS Stimulation/Toxicity: AMS, aggressive behavior, anxiety, tremors, seizures, encephalopathy” (SMOG FY27 (01 Oct 2026), p. 138)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Hypersensitivity, diarrhea, seizure risk in predisposed patients."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Valproate levels may decrease substantially."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "Variable"
    },
    {
     "heading": "Listed in",
@@ -881,10 +1003,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its card conflicts with the TCCC Guidelines (01 May 2026), the most recent official guidance for point-of-injury care, and is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from SMOG FY27 (01 Oct 2026) per the medical authority's ruling (item 1.7; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "SMOG FY27 (01 Oct 2026) (see page numbers above); medical authority ruling 1.7, 05 Dec 2026.",
   "related": [
    "cpg/cpg-57",
    "cpg/cpg-58",
@@ -909,7 +1031,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Esketamine",
   "description": "Dissociative analgesic · Spravato (product-specific)",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -928,7 +1050,39 @@ window.DRUGREF_DOCUMENTS = [
   "details": [
    {
     "heading": "Indication(s)",
-    "text": "Moderate-to-severe pain when intranasal analgesia is indicated in current TCCC"
+    "items": [
+     "“Casualty cannot stay in the fight/non-mission capable:” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "Dosage(s): analgesia",
+    "items": [
+     "“TCCC Medical Personnel:” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Esketamine 14 or 28 mg IN x 1.” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Repeat doses q30 min prn.” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Endpoints for Analgesia: Reduction of pain or development of nystagmus (rhythmic eye movement).” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Co-administration of benzodiazepines with Ketamine or Esketamine is NOT recommended.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“For all casualties given potent analgesics, monitor airway, breathing, and circulation closely.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Traumatic Brain Injury TBI and/or eye injury does not preclude the use of ketamine. Use caution with all sedating analgesics in TBI casualties as this may make it difficult to perform a neurologic exam or determine if the casualty is decompensating.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“If respirations are reduced after using opioids or ketamine, reposition the casualty’s airway into a “sniffing position”. If that fails, provide ventilatory support.” (TCCC Guidelines (01 May 2026), p. 11)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Dissociation, nystagmus, dizziness, nausea/vomiting, transient hypertension, agitation."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Additive CNS effects with opioids, alcohol, and sedatives."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "Rapid IN / duration variable"
    },
    {
     "heading": "Listed in",
@@ -937,10 +1091,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its card conflicts with the TCCC Guidelines (01 May 2026), the most recent official guidance for point-of-injury care, and is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.6; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.6, 05 Dec 2026.",
   "related": [],
   "tags": [
    "drug",
@@ -957,9 +1111,9 @@ window.DRUGREF_DOCUMENTS = [
  {
   "id": "drug-fentanyl",
   "title": "Fentanyl",
-  "description": "Opioid analgesic · Sublimaze; Actiq",
+  "description": "Opioid analgesic · Sublimaze",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -968,7 +1122,7 @@ window.DRUGREF_DOCUMENTS = [
    ],
    [
     "Trade / product names",
-    "Sublimaze; Actiq"
+    "Sublimaze"
    ],
    [
     "Class",
@@ -977,8 +1131,52 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
+    "heading": "Scope",
+    "items": [
+     "“The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.” (SMOG FY27 (01 Oct 2026), p. 2)",
+     "“Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.” (SMOG FY27 (01 Oct 2026), p. 2)"
+    ]
+   },
+   {
     "heading": "Indication(s)",
-    "text": "Mild-to-moderate or moderate-to-severe pain; ventilated-casualty analgesia"
+    "items": [
+     "“Pain relief” (SMOG FY27 (01 Oct 2026), p. 140)"
+    ]
+   },
+   {
+    "heading": "Contraindications / conditions",
+    "items": [
+     "“Hypersensitivity to fentanyl or any component of the formulation” (SMOG FY27 (01 Oct 2026), p. 140)",
+     "“MAOI taken in the past 14 days” (SMOG FY27 (01 Oct 2026), p. 140)",
+     "“Hypotension” (SMOG FY27 (01 Oct 2026), p. 140)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Note: Patients with prior opioid exposure may have increased tolerance and require higher dosing” (SMOG FY27 (01 Oct 2026), p. 140)",
+     "“• IV (SLOW) o 0.5-1 mcg/kg PRN for breakout pain q 30-60 min” (SMOG FY27 (01 Oct 2026), p. 140)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“When using only as pain medication and not adjunct to general anesthesia, ensure Slow IV Push (3-5 min). Rapid infusion may result in chest wall rigidity, impaired ventilation, or respiratory distress/arrest. Always be prepared for use of paralytic and intubation (positive control of airway)” (SMOG FY27 (01 Oct 2026), p. 140)"
+    ]
+   },
+   {
+    "heading": "Onset / duration",
+    "items": [
+     "“Onset of action – IV: almost immediate; Duration – IV: 0.5-1 hr” (SMOG FY27 (01 Oct 2026), p. 140)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Respiratory depression, hypotension, nausea, chest-wall rigidity with rapid/high dosing."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Additive CNS/respiratory depression with sedatives/alcohol."
    },
    {
     "heading": "Listed in",
@@ -987,10 +1185,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its card conflicts with the TCCC Guidelines (01 May 2026), the most recent official guidance for point-of-injury care, and is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from SMOG FY27 (01 Oct 2026) per the medical authority's ruling (item 1.3; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "SMOG FY27 (01 Oct 2026) (see page numbers above); medical authority ruling 1.3, 05 Dec 2026.",
   "related": [
    "cpg/cpg-57",
    "cpg/cpg-61",
@@ -1007,7 +1205,6 @@ window.DRUGREF_DOCUMENTS = [
    "pharmacology",
    "fentanyl",
    "sublimaze",
-   "actiq",
    "opioid",
    "analgesic"
   ]
@@ -1251,6 +1448,71 @@ window.DRUGREF_DOCUMENTS = [
   ]
  },
  {
+  "id": "drug-hypertonic-saline",
+  "title": "Hypertonic Saline",
+  "description": "Hyperosmolar agent",
+  "section": "Medications A–Z",
+  "type": "RX",
+  "refOnly": true,
+  "meta": [
+   [
+    "Generic name",
+    "Hypertonic Saline"
+   ],
+   [
+    "Class",
+    "Hyperosmolar agent"
+   ]
+  ],
+  "details": [
+   {
+    "heading": "Indication(s)",
+    "items": [
+     "“Identify and treat herniation (asymmetric or fixed/dilated pupil(s), or posturing):” (TCCC Guidelines (01 May 2026), p. 9)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Administer 250ml of 3% or 5% hypertonic saline OR 30ml of 23.4% hypertonic saline IV/IO over at least 10 minutes followed by a saline flush.” (TCCC Guidelines (01 May 2026), p. 9)"
+    ]
+   },
+   {
+    "heading": "Maximum dose",
+    "items": [
+     "“Repeat in 20 minutes if no response (max 2 doses).” (TCCC Guidelines (01 May 2026), p. 9)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Monitor IV/IO site and discontinue if signs of extravasation.” (TCCC Guidelines (01 May 2026), p. 9)",
+     "“Do NOT attempt to use hypertonic saline prophylactically to prevent herniation.” (TCCC Guidelines (01 May 2026), p. 9)",
+     "“Hypertonic saline is NOT a resuscitative fluid.” (TCCC Guidelines (01 May 2026), p. 9)"
+    ]
+   }
+  ],
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.14; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.14, 05 Dec 2026.",
+  "related": [
+   "cpg/cpg-63",
+   "cpg/cpg-66",
+   "cpg/cpg-91",
+   "ictl/081-000-0040"
+  ],
+  "tags": [
+   "drug",
+   "medication",
+   "pharmacology",
+   "hypertonic",
+   "saline",
+   "hyperosmolar",
+   "agent"
+  ]
+ },
+ {
   "id": "drug-ipratropium-bromide",
   "title": "Ipratropium Bromide",
   "description": "Anticholinergic bronchodilator · Atrovent",
@@ -1332,7 +1594,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Ketamine",
   "description": "Dissociative anesthetic / analgesic · Ketalar",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -1351,7 +1613,56 @@ window.DRUGREF_DOCUMENTS = [
   "details": [
    {
     "heading": "Indication(s)",
-    "text": "Moderate-to-severe pain; procedural sedation; airway management"
+    "items": [
+     "“Casualty cannot stay in the fight/non-mission capable:” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "Dosage(s): analgesia",
+    "items": [
+     "“TCCC Medical Personnel:” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Ketamine 100 mg IM.” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Ketamine 50 mg IN.” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Ketamine 25 mg (or 0.2 - 0.3 mg/kg) delivered IV or IO over 1 minute” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Repeat doses q30 min prn.” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“Endpoints for Analgesia: Reduction of pain or development of nystagmus (rhythmic eye movement).” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "Dosage(s): sedation (TCCC-Combat Paramedics/Providers only)",
+    "items": [
+     "“Sedation required (TCCC-Combat Paramedics/Providers): significant severe injuries requiring dissociation for casualty safety or mission success or when a casualty requires an invasive procedure; must be prepared to secure the airway:” (TCCC Guidelines (01 May 2026), p. 12)",
+     "“Ketamine 1-2 mg/kg slow IV/IO push initial dose” (TCCC Guidelines (01 May 2026), p. 12)",
+     "“Ketamine 300 mg IM (or 2-3 mg/kg IM) initial dose” (TCCC Guidelines (01 May 2026), p. 12)",
+     "“Endpoints: procedural (dissociative) anesthesia” (TCCC Guidelines (01 May 2026), p. 12)",
+     "“If continued dissociation is required, move to reference the Prolonged Casualty Care (PCC) analgesia and sedation guidelines.” (TCCC Guidelines (01 May 2026), p. 12)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Disarm and consider disconnecting communications equipment for casualties who are administered Ketamine.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Document a mental status exam using the AVPU method on the DD Form 1380 TCCC Card prior to administering ketamine.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Use the higher concentration (100 mg/ml) for IN route to minimize volume.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“IV/IO ketamine should be given slowly over 1 minute.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Co-administration of benzodiazepines with Ketamine or Esketamine is NOT recommended.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“For all casualties given potent analgesics, monitor airway, breathing, and circulation closely.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Traumatic Brain Injury TBI and/or eye injury does not preclude the use of ketamine. Use caution with all sedating analgesics in TBI casualties as this may make it difficult to perform a neurologic exam or determine if the casualty is decompensating.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“If respirations are reduced after using opioids or ketamine, reposition the casualty’s airway into a “sniffing position”. If that fails, provide ventilatory support.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“It is generally safe to give ketamine to a casualty who has previously received an opioid.” (TCCC Guidelines (01 May 2026), p. 11)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Nystagmus, dissociation, emergence reaction, hypertension, nausea/vomiting, laryngospasm (rare)."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Additive sedation with opioids/benzodiazepines."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "Rapid IV / 10-20 min"
    },
    {
     "heading": "Listed in",
@@ -1360,10 +1671,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its card conflicts with the TCCC Guidelines (01 May 2026), the most recent official guidance for point-of-injury care, and is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.1, 3.2; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.1, 3.2, 05 Dec 2026.",
   "related": [
    "cpg/cpg-57",
    "cpg/cpg-61",
@@ -1574,6 +1885,37 @@ window.DRUGREF_DOCUMENTS = [
     "text": "Confirm long-QT context when possible; monitor ECG, BP, respirations, and renal function where relevant."
    },
    {
+    "heading": "SMOG FY27: Scope",
+    "items": [
+     "“The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.” (SMOG FY27 (01 Oct 2026), p. 2)",
+     "“Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.” (SMOG FY27 (01 Oct 2026), p. 2)"
+    ]
+   },
+   {
+    "heading": "SMOG FY27: Dosage(s)",
+    "items": [
+     "“Torsades de Pointes or VF / Pulseless VT Associated with Torsades de Pointes (Off- labeled use) • IV / IO o 1-2 grams over 15 min. If no response or Torsades de Pointes recurs, may repeat dose to a total of 4 grams in 1 hr” (SMOG FY27 (01 Oct 2026), p. 154)"
+    ]
+   },
+   {
+    "heading": "SMOG FY27: Administration",
+    "items": [
+     "“Magnesium Sulfate should be diluted into 50-100 mL NS or D5W for all adult and pediatric infusions” (SMOG FY27 (01 Oct 2026), p. 154)"
+    ]
+   },
+   {
+    "heading": "SMOG FY27: Contraindications / conditions",
+    "items": [
+     "“Myocardial damage and heart blocks” (SMOG FY27 (01 Oct 2026), p. 154)"
+    ]
+   },
+   {
+    "heading": "SMOG FY27: Cautions",
+    "items": [
+     "“Possible cardiovascular arrest, respiratory depression, and hypotension in large doses” (SMOG FY27 (01 Oct 2026), p. 154)"
+    ]
+   },
+   {
     "heading": "Listed in",
     "items": [
      "68W Current CPG Reconciled Drug Reference, page 11 (Rev 4)"
@@ -1722,7 +2064,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Midazolam",
   "description": "Benzodiazepine sedative · Versed",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -1740,8 +2082,36 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
-    "heading": "Indication(s)",
-    "text": "Emergency sedation; ketamine emergence reaction; active seizure in severe TBI"
+    "heading": "Scope",
+    "items": [
+     "“Sedation required (TCCC-Combat Paramedics/Providers): significant severe injuries requiring dissociation for casualty safety or mission success or when a casualty requires an invasive procedure; must be prepared to secure the airway:” (TCCC Guidelines (01 May 2026), p. 12)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“If an emergence phenomenon occurs, consider giving 0.5-2 mg IV/IO midazolam.” (TCCC Guidelines (01 May 2026), p. 12)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Co-administration of benzodiazepines with Ketamine or Esketamine is NOT recommended.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“Polypharmacy is not recommended; benzodiazepines should NOT be used in conjunction with opioid analgesia.” (TCCC Guidelines (01 May 2026), p. 11)",
+     "“If a casualty appears to be partially dissociated, it is safer to administer more ketamine than to use a benzodiazepine.” (TCCC Guidelines (01 May 2026), p. 11)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Respiratory depression, hypotension, paradoxical agitation, amnesia."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Additive respiratory/CNS depression with opioids/other sedatives."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "Minutes / variable"
    },
    {
     "heading": "Listed in",
@@ -1750,10 +2120,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its card conflicts with the TCCC Guidelines (01 May 2026), the most recent official guidance for point-of-injury care, and is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.2, 3.3; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.2, 3.3, 05 Dec 2026.",
   "related": [
    "cpg/cpg-57",
    "cpg/cpg-61",
@@ -1838,7 +2208,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Moxifloxacin",
   "description": "Fluoroquinolone antibiotic · Avelox",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -1852,16 +2222,53 @@ window.DRUGREF_DOCUMENTS = [
    [
     "Class",
     "Fluoroquinolone antibiotic"
-   ],
-   [
-    "PCC card: used by",
-    "All Service Members (ASM), Combat Lifesavers (CLS) and Combat Medics (CM)"
    ]
   ],
   "details": [
    {
+    "heading": "Scope",
+    "items": [
+     "“The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.” (SMOG FY27 (01 Oct 2026), p. 2)",
+     "“Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.” (SMOG FY27 (01 Oct 2026), p. 2)"
+    ]
+   },
+   {
     "heading": "Indication(s)",
-    "text": "REPLACED as current first-line TCCC open-wound oral antibiotic"
+    "items": [
+     "“Used for infection control prophylaxis for traumatic open injuries and surgical prophylaxis” (SMOG FY27 (01 Oct 2026), p. 161)"
+    ]
+   },
+   {
+    "heading": "Contraindications / conditions",
+    "items": [
+     "“Hypersensitivity to moxifloxacin, other quinolone antibiotics, or any component of the formulation” (SMOG FY27 (01 Oct 2026), p. 161)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Infection Control • PO o 400 mg once daily (max DAILY dose: 400 mg/day)” (SMOG FY27 (01 Oct 2026), p. 161)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Superinfection – prolonged use may result in fungal or bacterial superinfection (including C.Difficile)” (SMOG FY27 (01 Oct 2026), p. 161)",
+     "“May cause QT prolongation” (SMOG FY27 (01 Oct 2026), p. 161)",
+     "“Avoid use in known aortic aneurysm or dissection” (SMOG FY27 (01 Oct 2026), p. 161)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "QT prolongation, tendon injury, neuropathy, dysglycemia, CNS effects."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "QT-prolonging agents and polyvalent cations affect use/absorption."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "N/A"
    },
    {
     "heading": "Listed in",
@@ -1871,10 +2278,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "The card is not fully reconciled (“Do not use legacy”). Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from SMOG FY27 (01 Oct 2026) per the medical authority's ruling (item 1.13; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "SMOG FY27 (01 Oct 2026) (see page numbers above); medical authority ruling 1.13, 05 Dec 2026.",
   "related": [
    "cpg/cpg-58",
    "cpg/cpg-62",
@@ -1896,7 +2303,7 @@ window.DRUGREF_DOCUMENTS = [
  {
   "id": "drug-naloxone",
   "title": "Naloxone",
-  "description": "Opioid antagonist · Narcan; Kloxxado",
+  "description": "Opioid antagonist · Narcan",
   "section": "Medications A–Z",
   "type": "RX",
   "refOnly": true,
@@ -1907,7 +2314,7 @@ window.DRUGREF_DOCUMENTS = [
    ],
    [
     "Trade / product names",
-    "Narcan; Kloxxado"
+    "Narcan"
    ],
    [
     "Class",
@@ -1916,36 +2323,53 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
-    "heading": "Indication(s)",
-    "text": "Opioid overdose with respiratory depression"
+    "heading": "Scope",
+    "items": [
+     "“The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.” (SMOG FY27 (01 Oct 2026), p. 2)",
+     "“Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.” (SMOG FY27 (01 Oct 2026), p. 2)"
+    ]
    },
    {
-    "heading": "Route(s)",
-    "text": "IV/IO/IN/IM"
+    "heading": "Indication(s)",
+    "items": [
+     "“Reversal of opioid drug effects, including respiratory depression” (SMOG FY27 (01 Oct 2026), p. 162)"
+    ]
    },
    {
     "heading": "Contraindications / conditions",
-    "text": "Airway and ventilation support are primary. Titrate to adequate ventilation under local protocol."
+    "items": [
+     "“Hypersensitivity to naloxone or any component of the formulation” (SMOG FY27 (01 Oct 2026), p. 162)"
+    ]
    },
    {
     "heading": "Dosage(s)",
-    "text": "Use current local protocol; existing ERC supports IV/IO/IN/IM routes but not a single universal dose on this card."
+    "items": [
+     "“Opioid Overdose • IV (Push over 30 sec) / IM / / SubQ o 0.4-2 mg q 2-3 min PRN” (SMOG FY27 (01 Oct 2026), p. 162)",
+     "“If there is no response after 10 mg total, look for other causes of respiratory depression” (SMOG FY27 (01 Oct 2026), p. 162)",
+     "“Following reversal, may need to readminister after 20-60 minutes” (SMOG FY27 (01 Oct 2026), p. 162)",
+     "“• IN o 2-4 mg; 2 mg in each nostril” (SMOG FY27 (01 Oct 2026), p. 162)",
+     "“Reversal of Respiratory Depression with Therapeutic Opioid Doses • IV (Push over 30 sec) / IM / IN / SubQ o 0.05-0.2 mg q 2-3 min PRN; repeat doses may be needed within 1-2 hr intervals” (SMOG FY27 (01 Oct 2026), p. 162)"
+    ]
    },
    {
-    "heading": "Potential side effects",
+    "heading": "Cautions",
+    "items": [
+     "“When correcting respiratory depression in a postoperative (intubated patient), carefully titrate the dose to reverse hypoventilation; do not fully awaken patient or reverse analgesic effect” (SMOG FY27 (01 Oct 2026), p. 162)",
+     "“Recurrence of respiratory and / or CNS depression is possible; continue to watch for respiratory or CNS depression” (SMOG FY27 (01 Oct 2026), p. 162)",
+     "“May precipitate acute narcotic withdrawal in opioid-dependent patients, including pain, tachycardia, hypertension, abdominal cramps, diarrhea, nausea, vomiting, agitation, and irritability” (SMOG FY27 (01 Oct 2026), p. 162)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
     "text": "Acute withdrawal, agitation, vomiting, hypertension, pulmonary edema (rare)."
    },
    {
-    "heading": "Drug interactions",
+    "heading": "Drug interactions (reference card)",
     "text": "May precipitate withdrawal in opioid-dependent patient."
    },
    {
-    "heading": "Onset / peak / duration",
+    "heading": "Onset / peak / duration (reference card)",
     "text": "Minutes / 30-90 min"
-   },
-   {
-    "heading": "Tactical considerations",
-    "text": "Monitor for recurrent respiratory depression; opioid duration may exceed naloxone duration."
    },
    {
     "heading": "Listed in",
@@ -1956,8 +2380,8 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "approvedDoses": true,
   "noticeLabel": "Approved reference.",
-  "notice": "Card content approved by medical authority on 19 Nov 2026 (Rev 5 file dated 18 Nov 2026). Verify drug, concentration (mg/mL), dose, volume and route before every administration, and follow local protocol, formulary, credentialing and medical direction.",
-  "source": "68W Current CPG Reconciled Drug Reference (PCC card format), page 14 (Rev 4), 18 Nov 2026; approved 19 Nov 2026. Bracketed source numbers in the card are omitted because the reference does not define them.",
+  "notice": "Dosing quoted word for word from SMOG FY27 (01 Oct 2026) per the medical authority's ruling (item 2.2; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "SMOG FY27 (01 Oct 2026) (see page numbers above); medical authority ruling 2.2, 05 Dec 2026.",
   "related": [
    "cpg/cpg-61",
    "cpg/cpg-91",
@@ -1969,7 +2393,6 @@ window.DRUGREF_DOCUMENTS = [
    "pharmacology",
    "naloxone",
    "narcan",
-   "kloxxado",
    "opioid",
    "antagonist"
   ]
@@ -2056,7 +2479,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Ondansetron",
   "description": "Antiemetic · Zofran",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -2074,8 +2497,22 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
-    "heading": "Indication(s)",
-    "text": "Nausea/vomiting"
+    "heading": "Dosage(s)",
+    "items": [
+     "“Ondansetron, 4 mg Orally Dissolving Tablet (ODT)/IV/IO/IM, every 8 hours as needed for nausea or vomiting.” (TCCC Guidelines (01 May 2026), p. 11)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Headache, constipation, QT prolongation, serotonin syndrome (rare)."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "QT-prolonging and serotonergic agents."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "Minutes / 4-8 h"
    },
    {
     "heading": "Listed in",
@@ -2084,10 +2521,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its card conflicts with the TCCC Guidelines (01 May 2026), the most recent official guidance for point-of-injury care, and is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.5, 3.4; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.5, 3.4, 05 Dec 2026.",
   "related": [
    "cpg/cpg-61",
    "cpg/cpg-62",
@@ -2108,7 +2545,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Oxygen",
   "description": "Medical gas · Medical oxygen (no single trade name)",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -2126,8 +2563,55 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
+    "heading": "Scope",
+    "items": [
+     "“Principles of Tactical Evacuation Care (TACEVAC)” (TCCC Guidelines (01 May 2026), p. 15)"
+    ]
+   },
+   {
     "heading": "Indication(s)",
-    "text": "Hypoxemia/selected transport and inhalation indications"
+    "items": [
+     "“Most combat casualties do not require supplemental oxygen, but administration of oxygen may be of benefit for the following types of casualties:” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Low oxygen saturation by pulse oximetry” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Injuries associated with impaired oxygenation” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Unconscious casualty” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Casualty with TBI (maintain oxygen saturation ≥ 92%)” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Casualty in shock” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Casualty at altitude” (TCCC Guidelines (01 May 2026), p. 15)",
+     "“Known or suspected smoke inhalation” (TCCC Guidelines (01 May 2026), p. 15)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Casualties with moderate/severe TBI should be given supplemental oxygen when available to maintain an oxygen saturation ≥ 92 %.” (TCCC Guidelines (01 May 2026), p. 5)",
+     "“Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5).” (TCCC Guidelines (01 May 2026), p. 9)",
+     "“Administer supplemental oxygen if available.” (TCCC Guidelines (01 May 2026), p. 9)"
+    ]
+   },
+   {
+    "heading": "Administration",
+    "items": [
+     "“If the casualty has impaired ventilation and uncorrectable hypoxia with decreasing oxygen saturation below 90% (or below 92% with moderate/severe TBI), consider insertion of a properly sized Nasopharyngeal Airway, and ventilate using a 1000ml resuscitator Bag-Valve-Mask.” (TCCC Guidelines (01 May 2026), p. 5)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“Initiate pulse oximetry. All individuals with moderate/severe TBI should be monitored with pulse oximetry. Readings may be misleading in the settings of shock or marked hypothermia.” (TCCC Guidelines (01 May 2026), p. 5)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Drying of mucosa; oxygen toxicity with prolonged high exposure."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Fire hazard; ensure safe handling."
+   },
+   {
+    "heading": "Onset / peak / duration (reference card)",
+    "text": "Immediate"
    },
    {
     "heading": "Listed in",
@@ -2136,10 +2620,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "Its transport SpO2 target differs from SMOG FY27 (01 Oct 2026) and TCCC 2026; this is being reconciled. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.10, 3.8; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.10, 3.8, 05 Dec 2026.",
   "related": [],
   "tags": [
    "drug",
@@ -2159,7 +2643,7 @@ window.DRUGREF_DOCUMENTS = [
   "title": "Promethazine",
   "description": "Antiemetic / antihistamine · Phenergan",
   "section": "Medications A–Z",
-  "type": "INDEX",
+  "type": "RX",
   "refOnly": true,
   "meta": [
    [
@@ -2177,8 +2661,75 @@ window.DRUGREF_DOCUMENTS = [
   ],
   "details": [
    {
+    "heading": "Scope",
+    "items": [
+     "“The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.” (SMOG FY27 (01 Oct 2026), p. 2)",
+     "“Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.” (SMOG FY27 (01 Oct 2026), p. 2)"
+    ]
+   },
+   {
     "heading": "Indication(s)",
-    "text": "Nausea/vomiting or motion-sickness option"
+    "items": [
+     "“Symptomatic treatment for allergic conditions; antiemetic; motion sickness; sedative; adjunct to postoperative analgesia and anesthesia” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Contraindications / conditions",
+    "items": [
+     "“Hypersensitivity to promethazine, phenothiazine allergy, or any component of the formulation” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“Coma” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“Children < 2 years old” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“Intra-arterial and SubQ administration” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“IV concentrations greater than 1 mg/mL; greater risk for tissue necrosis” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Antiemetic • IM / IV push over > 1 min o 12.5 mg not to exceed 25 mg. May repeat 12.5 mg once after 10 mins if first dose is ineffective. Subsequent dose of 25 mg may be given q 4-6 hrs” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Administration",
+    "items": [
+     "“Can dilute with 10-20 mL of NS” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Allergic Conditions (Including Allergic Reactions to Blood or Plasma) • IM / IV o 25 mg; may repeat in 2 hrs PRN” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Cautions",
+    "items": [
+     "“May cause bradycardia, hyper / hypotension, nonspecific QT changes, orthostatic hypotension, tachycardia. Life threatening arrhythmia has occurred with normal dosage” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“May cause extrapyramidal symptoms (pseudoparkinsonism, acute dystonic reactions, akathisia, etc.)” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“Avoid use in severe respiratory disease (asthma, COPD), and in patients using other sedatives or depressants: may lead to respiratory depression” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“Vesicant (causes blisters): can cause severe tissue injury regardless of route of delivery” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Administration",
+    "items": [
+     "“Deep IM injection or IV inline” (SMOG FY27 (01 Oct 2026), p. 173)",
+     "“For IV, ensure proper needle/catheter venous placement; avoid extravasation. Slow IVP over 1 min” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Onset / duration",
+    "items": [
+     "“Onset of action - IV: 5 mins; Duration: 4-6 hrs” (SMOG FY27 (01 Oct 2026), p. 173)"
+    ]
+   },
+   {
+    "heading": "Potential side effects (reference card)",
+    "text": "Sedation, anticholinergic effects, hypotension, dystonia (rare)."
+   },
+   {
+    "heading": "Drug interactions (reference card)",
+    "text": "Additive CNS depression/anticholinergic effects."
    },
    {
     "heading": "Listed in",
@@ -2187,10 +2738,10 @@ window.DRUGREF_DOCUMENTS = [
     ]
    }
   ],
-  "approvedDoses": false,
-  "noticeLabel": "Dose held.",
-  "notice": "The PCC Guidelines (CPG 91, Jun 2023 rapid update) removed the promethazine recommendation, and TCCC 2026 does not include it. Dosing and administration details for this drug are withheld until it is resolved. Follow your approved local protocol and medical direction.",
-  "source": null,
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from SMOG FY27 (01 Oct 2026) per the medical authority's ruling (item 1.8; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "SMOG FY27 (01 Oct 2026) (see page numbers above); medical authority ruling 1.8, 05 Dec 2026.",
   "related": [
    "cpg/cpg-91"
   ],
@@ -2202,6 +2753,58 @@ window.DRUGREF_DOCUMENTS = [
    "phenergan",
    "antiemetic",
    "antihistamine"
+  ]
+ },
+ {
+  "id": "drug-suzetrigine",
+  "title": "Suzetrigine",
+  "description": "Non-opioid analgesic",
+  "section": "Medications A–Z",
+  "type": "RX",
+  "refOnly": true,
+  "meta": [
+   [
+    "Generic name",
+    "Suzetrigine"
+   ],
+   [
+    "Class",
+    "Non-opioid analgesic"
+   ]
+  ],
+  "details": [
+   {
+    "heading": "Indication(s)",
+    "items": [
+     "“Casualty can stay in the fight/mission capable:” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "Scope",
+    "items": [
+     "“Analgesia is self-administered or co-administered by TCCC Personnel.” (TCCC Guidelines (01 May 2026), p. 10)",
+     "“TCCC Combat Wound Medication Pack (CWMP)” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   },
+   {
+    "heading": "Dosage(s)",
+    "items": [
+     "“Suzetrigine – 100 mg PO once (2 x 50 mg tablets) then 50 mg PO every 12 hours” (TCCC Guidelines (01 May 2026), p. 10)"
+    ]
+   }
+  ],
+  "approvedDoses": true,
+  "noticeLabel": "Approved reference.",
+  "notice": "Dosing quoted word for word from TCCC Guidelines (01 May 2026) per the medical authority's ruling (item 1.14; 05 Dec 2026). Verify drug, concentration, dose, volume and route before every administration, and follow local protocol, credentialing and medical direction.",
+  "source": "TCCC Guidelines (01 May 2026) (see page numbers above); medical authority ruling 1.14, 05 Dec 2026.",
+  "related": [],
+  "tags": [
+   "drug",
+   "medication",
+   "pharmacology",
+   "suzetrigine",
+   "opioid",
+   "analgesic"
   ]
  },
  {
@@ -2357,7 +2960,7 @@ window.DRUGREF_DOCUMENTS = [
    ],
    [
     "On this site",
-    "16 drugs with approved dosing, 14 held"
+    "30 drugs with approved dosing, 4 held"
    ]
   ],
   "noticeLabel": "Approved reference.",

@@ -1,0 +1,1290 @@
+{
+ "_comment": "Word-for-word source dosing per the medical authority's rulings (approval checklist reviewed 05 Dec 2026). Built by content-curator; every quote is verified on its page by scripts/build_drugref.py. 'pending' entries are not published.",
+ "drugs": {
+  "KETAMINE": {
+   "item": "1.1, 3.2",
+   "source": "tccc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Indication(s)",
+     "quote": "Casualty cannot stay in the fight/non-mission capable:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "TCCC Medical Personnel:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Ketamine 100 mg IM.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Ketamine 50 mg IN.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Ketamine 25 mg (or 0.2 - 0.3 mg/kg) delivered IV or IO over 1 minute",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Repeat doses q30 min prn.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Endpoints for Analgesia: Reduction of pain or development of nystagmus (rhythmic eye movement).",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): sedation (TCCC-Combat Paramedics/Providers only)",
+     "quote": "Sedation required (TCCC-Combat Paramedics/Providers): significant severe injuries requiring dissociation for casualty safety or mission success or when a casualty requires an invasive procedure; must be prepared to secure the airway:",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Dosage(s): sedation (TCCC-Combat Paramedics/Providers only)",
+     "quote": "Ketamine 1-2 mg/kg slow IV/IO push initial dose",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Dosage(s): sedation (TCCC-Combat Paramedics/Providers only)",
+     "quote": "Ketamine 300 mg IM (or 2-3 mg/kg IM) initial dose",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Dosage(s): sedation (TCCC-Combat Paramedics/Providers only)",
+     "quote": "Endpoints: procedural (dissociative) anesthesia",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Dosage(s): sedation (TCCC-Combat Paramedics/Providers only)",
+     "quote": "If continued dissociation is required, move to reference the Prolonged Casualty Care (PCC) analgesia and sedation guidelines.",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Disarm and consider disconnecting communications equipment for casualties who are administered Ketamine.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Document a mental status exam using the AVPU method on the DD Form 1380 TCCC Card prior to administering ketamine.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Use the higher concentration (100 mg/ml) for IN route to minimize volume.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "IV/IO ketamine should be given slowly over 1 minute.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Co-administration of benzodiazepines with Ketamine or Esketamine is NOT recommended.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "For all casualties given potent analgesics, monitor airway, breathing, and circulation closely.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Traumatic Brain Injury TBI and/or eye injury does not preclude the use of ketamine. Use caution with all sedating analgesics in TBI casualties as this may make it difficult to perform a neurologic exam or determine if the casualty is decompensating.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "If respirations are reduced after using opioids or ketamine, reposition the casualty’s airway into a “sniffing position”. If that fails, provide ventilatory support.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "It is generally safe to give ketamine to a casualty who has previously received an opioid.",
+     "doc": "tccc",
+     "page": 11
+    }
+   ]
+  },
+  "MIDAZOLAM": {
+   "item": "1.2, 3.3",
+   "source": "tccc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "Sedation required (TCCC-Combat Paramedics/Providers): significant severe injuries requiring dissociation for casualty safety or mission success or when a casualty requires an invasive procedure; must be prepared to secure the airway:",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "If an emergence phenomenon occurs, consider giving 0.5-2 mg IV/IO midazolam.",
+     "doc": "tccc",
+     "page": 12
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Co-administration of benzodiazepines with Ketamine or Esketamine is NOT recommended.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Polypharmacy is not recommended; benzodiazepines should NOT be used in conjunction with opioid analgesia.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "If a casualty appears to be partially dissociated, it is safer to administer more ketamine than to use a benzodiazepine.",
+     "doc": "tccc",
+     "page": 11
+    }
+   ]
+  },
+  "FENTANYL": {
+   "item": "1.3",
+   "source": "smog",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Scope",
+     "quote": "Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Pain relief",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypersensitivity to fentanyl or any component of the formulation",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "MAOI taken in the past 14 days",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypotension",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Note: Patients with prior opioid exposure may have increased tolerance and require higher dosing",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "• IV (SLOW) o 0.5-1 mcg/kg PRN for breakout pain q 30-60 min",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Cautions",
+     "quote": "When using only as pain medication and not adjunct to general anesthesia, ensure Slow IV Push (3-5 min). Rapid infusion may result in chest wall rigidity, impaired ventilation, or respiratory distress/arrest. Always be prepared for use of paralytic and intubation (positive control of airway)",
+     "doc": "smog",
+     "page": 140,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 41
+    },
+    {
+     "heading": "Onset / duration",
+     "quote": "Onset of action – IV: almost immediate; Duration – IV: 0.5-1 hr",
+     "doc": "smog",
+     "page": 140
+    }
+   ],
+   "trade": "Sublimaze",
+   "keepCardFields": [
+    "POTENTIAL SIDE EFFECTS",
+    "DRUG INTERACTIONS"
+   ]
+  },
+  "ONDANSETRON": {
+   "item": "1.5, 3.4",
+   "source": "tccc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Dosage(s)",
+     "quote": "Ondansetron, 4 mg Orally Dissolving Tablet (ODT)/IV/IO/IM, every 8 hours as needed for nausea or vomiting.",
+     "doc": "tccc",
+     "page": 11
+    }
+   ]
+  },
+  "ESKETAMINE": {
+   "item": "1.6",
+   "source": "tccc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Indication(s)",
+     "quote": "Casualty cannot stay in the fight/non-mission capable:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "TCCC Medical Personnel:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Esketamine 14 or 28 mg IN x 1.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Repeat doses q30 min prn.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s): analgesia",
+     "quote": "Endpoints for Analgesia: Reduction of pain or development of nystagmus (rhythmic eye movement).",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Co-administration of benzodiazepines with Ketamine or Esketamine is NOT recommended.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "For all casualties given potent analgesics, monitor airway, breathing, and circulation closely.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Traumatic Brain Injury TBI and/or eye injury does not preclude the use of ketamine. Use caution with all sedating analgesics in TBI casualties as this may make it difficult to perform a neurologic exam or determine if the casualty is decompensating.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Cautions",
+     "quote": "If respirations are reduced after using opioids or ketamine, reposition the casualty’s airway into a “sniffing position”. If that fails, provide ventilatory support.",
+     "doc": "tccc",
+     "page": 11
+    }
+   ]
+  },
+  "ERTAPENEM": {
+   "item": "1.7",
+   "source": "smog",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Scope",
+     "quote": "Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Used for infection control prophylaxis for traumatic open injuries and surgical prophylaxis",
+     "doc": "smog",
+     "page": 138,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 39
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypersensitivity to any component of this product or to other drugs in the same class or in patients who have demonstrated anaphylactic reactions to other beta-lactams (e.g., penicillin and cephalosporins)",
+     "doc": "smog",
+     "page": 138,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 39
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Infection Control • IV / IO o 1 gram in 250 mL NS over 5 mins; single dose",
+     "doc": "smog",
+     "page": 138,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 39,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Infection Prophylaxis • IV / IO o 1 gram in 250 mL NS over 5 mins; single dose",
+     "doc": "smog",
+     "page": 138,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 39,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Superinfection: prolonged use may result in fungal or bacterial superinfection (including C. Difficile)",
+     "doc": "smog",
+     "page": 138,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 39
+    },
+    {
+     "heading": "Cautions",
+     "quote": "CNS Stimulation/Toxicity: AMS, aggressive behavior, anxiety, tremors, seizures, encephalopathy",
+     "doc": "smog",
+     "page": 138,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 39
+    }
+   ]
+  },
+  "PROMETHAZINE": {
+   "item": "1.8",
+   "source": "smog",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Scope",
+     "quote": "Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Symptomatic treatment for allergic conditions; antiemetic; motion sickness; sedative; adjunct to postoperative analgesia and anesthesia",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypersensitivity to promethazine, phenothiazine allergy, or any component of the formulation",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Coma",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Children < 2 years old",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Intra-arterial and SubQ administration",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "IV concentrations greater than 1 mg/mL; greater risk for tissue necrosis",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Antiemetic • IM / IV push over > 1 min o 12.5 mg not to exceed 25 mg. May repeat 12.5 mg once after 10 mins if first dose is ineffective. Subsequent dose of 25 mg may be given q 4-6 hrs",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Administration",
+     "quote": "Can dilute with 10-20 mL of NS",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Allergic Conditions (Including Allergic Reactions to Blood or Plasma) • IM / IV o 25 mg; may repeat in 2 hrs PRN",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May cause bradycardia, hyper / hypotension, nonspecific QT changes, orthostatic hypotension, tachycardia. Life threatening arrhythmia has occurred with normal dosage",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May cause extrapyramidal symptoms (pseudoparkinsonism, acute dystonic reactions, akathisia, etc.)",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Avoid use in severe respiratory disease (asthma, COPD), and in patients using other sedatives or depressants: may lead to respiratory depression",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Vesicant (causes blisters): can cause severe tissue injury regardless of route of delivery",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Administration",
+     "quote": "Deep IM injection or IV inline",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Administration",
+     "quote": "For IV, ensure proper needle/catheter venous placement; avoid extravasation. Slow IVP over 1 min",
+     "doc": "smog",
+     "page": 173,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 74
+    },
+    {
+     "heading": "Onset / duration",
+     "quote": "Onset of action - IV: 5 mins; Duration: 4-6 hrs",
+     "doc": "smog",
+     "page": 173
+    }
+   ],
+   "keepCardFields": [
+    "POTENTIAL SIDE EFFECTS",
+    "DRUG INTERACTIONS"
+   ]
+  },
+  "OXYGEN": {
+   "item": "1.10, 3.8",
+   "source": "tccc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "Principles of Tactical Evacuation Care (TACEVAC)",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Most combat casualties do not require supplemental oxygen, but administration of oxygen may be of benefit for the following types of casualties:",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Low oxygen saturation by pulse oximetry",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Injuries associated with impaired oxygenation",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Unconscious casualty",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Casualty with TBI (maintain oxygen saturation ≥ 92%)",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Casualty in shock",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Casualty at altitude",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Known or suspected smoke inhalation",
+     "doc": "tccc",
+     "page": 15
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Casualties with moderate/severe TBI should be given supplemental oxygen when available to maintain an oxygen saturation ≥ 92 %.",
+     "doc": "tccc",
+     "page": 5
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5).",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Administer supplemental oxygen if available.",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Administration",
+     "quote": "If the casualty has impaired ventilation and uncorrectable hypoxia with decreasing oxygen saturation below 90% (or below 92% with moderate/severe TBI), consider insertion of a properly sized Nasopharyngeal Airway, and ventilate using a 1000ml resuscitator Bag-Valve-Mask.",
+     "doc": "tccc",
+     "page": 5
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Initiate pulse oximetry. All individuals with moderate/severe TBI should be monitored with pulse oximetry. Readings may be misleading in the settings of shock or marked hypothermia.",
+     "doc": "tccc",
+     "page": 5
+    }
+   ]
+  },
+  "CALCIUM GLUCONATE": {
+   "item": "1.11, 3.9",
+   "source": "tccc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Dosage(s)",
+     "quote": "If blood products are transfused, administer one gram of calcium (30 ml of 10% calcium gluconate or 10 ml of 10% calcium chloride) IV/IO after the first transfused product.",
+     "doc": "tccc",
+     "page": 7
+    }
+   ]
+  },
+  "MOXIFLOXACIN": {
+   "item": "1.13",
+   "source": "smog",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Scope",
+     "quote": "Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Used for infection control prophylaxis for traumatic open injuries and surgical prophylaxis",
+     "doc": "smog",
+     "page": 161,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 62
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypersensitivity to moxifloxacin, other quinolone antibiotics, or any component of the formulation",
+     "doc": "smog",
+     "page": 161,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 62
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Infection Control • PO o 400 mg once daily (max DAILY dose: 400 mg/day)",
+     "doc": "smog",
+     "page": 161,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 62,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Superinfection – prolonged use may result in fungal or bacterial superinfection (including C.Difficile)",
+     "doc": "smog",
+     "page": 161,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 62
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May cause QT prolongation",
+     "doc": "smog",
+     "page": 161,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 62
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Avoid use in known aortic aneurysm or dissection",
+     "doc": "smog",
+     "page": 161,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 62
+    }
+   ]
+  },
+  "NALOXONE": {
+   "item": "2.2",
+   "source": "smog",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Scope",
+     "quote": "The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Scope",
+     "quote": "Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "Indication(s)",
+     "quote": "Reversal of opioid drug effects, including respiratory depression",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypersensitivity to naloxone or any component of the formulation",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Opioid Overdose • IV (Push over 30 sec) / IM / / SubQ o 0.4-2 mg q 2-3 min PRN",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "If there is no response after 10 mg total, look for other causes of respiratory depression",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Following reversal, may need to readminister after 20-60 minutes",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "• IN o 2-4 mg; 2 mg in each nostril",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Reversal of Respiratory Depression with Therapeutic Opioid Doses • IV (Push over 30 sec) / IM / IN / SubQ o 0.05-0.2 mg q 2-3 min PRN; repeat doses may be needed within 1-2 hr intervals",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    },
+    {
+     "heading": "Cautions",
+     "quote": "When correcting respiratory depression in a postoperative (intubated patient), carefully titrate the dose to reverse hypoventilation; do not fully awaken patient or reverse analgesic effect",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Recurrence of respiratory and / or CNS depression is possible; continue to watch for respiratory or CNS depression",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May precipitate acute narcotic withdrawal in opioid-dependent patients, including pain, tachycardia, hypertension, abdominal cramps, diarrhea, nausea, vomiting, agitation, and irritability",
+     "doc": "smog",
+     "page": 162,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 63
+    }
+   ],
+   "trade": "Narcan"
+  },
+  "CEFTRIAXONE": {
+   "item": "2.3",
+   "source": "tccc",
+   "mode": "add",
+   "fields": [
+    {
+     "heading": "TCCC 2026: Penetrating eye trauma",
+     "quote": "If a penetrating eye injury is noted or suspected:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "TCCC 2026: Penetrating eye trauma",
+     "quote": "Administer ceftriaxone 2g IV or IM, or cefadroxil 1g orally as soon as possible.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "TCCC 2026: Open combat wounds",
+     "quote": "Antibiotics recommended for all open combat wounds and invasive procedures.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "TCCC 2026: Open combat wounds",
+     "quote": "If unable to take PO meds (shock, unconsciousness):",
+     "doc": "tccc",
+     "page": 11
+    }
+   ]
+  },
+  "MAGNESIUM SULFATE": {
+   "item": "2.5",
+   "source": "smog",
+   "mode": "add",
+   "fields": [
+    {
+     "heading": "SMOG FY27: Scope",
+     "quote": "The SMOG is intended for CCFPs and prehospital professionals who manage emergencies and treat patients in both garrison, humanitarian, and combat theater environments IAW the current H-60 Aircrew Training Manual (ATM) Task 2120 and Appendix F.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "SMOG FY27: Scope",
+     "quote": "Unit Medical Directors are expected to adjust these protocols to fit their unit’s mission and medical air crews’ training/experience.",
+     "doc": "smog",
+     "page": 2
+    },
+    {
+     "heading": "SMOG FY27: Dosage(s)",
+     "quote": "Torsades de Pointes or VF / Pulseless VT Associated with Torsades de Pointes (Off- labeled use) • IV / IO o 1-2 grams over 15 min. If no response or Torsades de Pointes recurs, may repeat dose to a total of 4 grams in 1 hr",
+     "doc": "smog",
+     "page": 154,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792
+     }
+    },
+    {
+     "heading": "SMOG FY27: Administration",
+     "quote": "Magnesium Sulfate should be diluted into 50-100 mL NS or D5W for all adult and pediatric infusions",
+     "doc": "smog",
+     "page": 154,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 55
+    },
+    {
+     "heading": "SMOG FY27: Contraindications / conditions",
+     "quote": "Myocardial damage and heart blocks",
+     "doc": "smog",
+     "page": 154
+    },
+    {
+     "heading": "SMOG FY27: Cautions",
+     "quote": "Possible cardiovascular arrest, respiratory depression, and hypotension in large doses",
+     "doc": "smog",
+     "page": 154
+    }
+   ]
+  },
+  "HYPERTONIC SALINE": {
+   "item": "1.14",
+   "source": "tccc",
+   "mode": "new",
+   "class": "Hyperosmolar agent",
+   "fields": [
+    {
+     "heading": "Indication(s)",
+     "quote": "Identify and treat herniation (asymmetric or fixed/dilated pupil(s), or posturing):",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Administer 250ml of 3% or 5% hypertonic saline OR 30ml of 23.4% hypertonic saline IV/IO over at least 10 minutes followed by a saline flush.",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Maximum dose",
+     "quote": "Repeat in 20 minutes if no response (max 2 doses).",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Monitor IV/IO site and discontinue if signs of extravasation.",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Do NOT attempt to use hypertonic saline prophylactically to prevent herniation.",
+     "doc": "tccc",
+     "page": 9
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Hypertonic saline is NOT a resuscitative fluid.",
+     "doc": "tccc",
+     "page": 9
+    }
+   ]
+  },
+  "SUZETRIGINE": {
+   "item": "1.14",
+   "source": "tccc",
+   "mode": "new",
+   "class": "Non-opioid analgesic",
+   "fields": [
+    {
+     "heading": "Indication(s)",
+     "quote": "Casualty can stay in the fight/mission capable:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Scope",
+     "quote": "Analgesia is self-administered or co-administered by TCCC Personnel.",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Scope",
+     "quote": "TCCC Combat Wound Medication Pack (CWMP)",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "Suzetrigine – 100 mg PO once (2 x 50 mg tablets) then 50 mg PO every 12 hours",
+     "doc": "tccc",
+     "page": 10
+    }
+   ]
+  },
+  "CEFADROXIL": {
+   "item": "1.14",
+   "source": "tccc",
+   "mode": "new",
+   "class": "Cephalosporin antibiotic",
+   "fields": [
+    {
+     "heading": "Open combat wounds",
+     "quote": "Antibiotics recommended for all open combat wounds and invasive procedures.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Open combat wounds",
+     "quote": "If able to take PO meds:",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Open combat wounds",
+     "quote": "Cefadroxil 1 gram PO once a day.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Penetrating eye trauma",
+     "quote": "If a penetrating eye injury is noted or suspected:",
+     "doc": "tccc",
+     "page": 10
+    },
+    {
+     "heading": "Penetrating eye trauma",
+     "quote": "Administer ceftriaxone 2g IV or IM, or cefadroxil 1g orally as soon as possible.",
+     "doc": "tccc",
+     "page": 10
+    }
+   ]
+  },
+  "CEPHALEXIN": {
+   "item": "1.14",
+   "source": "tccc",
+   "mode": "new",
+   "class": "Cephalosporin antibiotic",
+   "fields": [
+    {
+     "heading": "Open combat wounds",
+     "quote": "Antibiotics recommended for all open combat wounds and invasive procedures.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Open combat wounds",
+     "quote": "If able to take PO meds:",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Open combat wounds",
+     "quote": "Cefadroxil 1 gram PO once a day.",
+     "doc": "tccc",
+     "page": 11
+    },
+    {
+     "heading": "Open combat wounds",
+     "quote": "OR Cephalexin 500mg PO every 6 hours (Alternative)",
+     "doc": "tccc",
+     "page": 11
+    }
+   ]
+  }
+ },
+ "pending": {
+  "KETOROLAC": {
+   "item": "1.9",
+   "source": "smog",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Indication(s)",
+     "quote": "Short term management of moderate to severe acute pain as an opioid alternative",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Not for use as pain management for battlefield trauma patients!",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Hypersensitivity to Ketorolac, Aspirin, other NSAIDs, or any component of the formulation",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "High risk of bleeding, recent history of GI bleeding or perforation, known history of peptic ulcer disease",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Suspected cerebrovascular bleeding",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Renal disease or patients at risk of renal failure secondary to volume depletion",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Contraindications / conditions",
+     "quote": "Concurrent use with other NSAIDs: Significant drug interactions exist. Requires dose / frequency adjustment or avoidance",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "• IV o Adults ≥ 50 kg: 15-30 mg q 6 hrs (max DAILY dose: 120 mg) o Adults ≥ 65 years and/or adults ≤ 50 kg: 15 mg q 6 hours (max DAILY dose: 60 mg)",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "• IM o Adults ≥ 50 kg: 15-30 mg q 6 hrs (max DAILY dose: 120 mg) o Adults ≥ 65 years and/or adults ≤ 50 kg: 15-30 mg q 6 hrs (max DAILY dose: 60 mg)",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49,
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "W": 300,
+      "H": 792,
+      "note": "Two-column page: quote verified in pdftotext -layout of the left (ADULT) column only, -x 0 -y 0 -W 300 -H 792"
+     }
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Inhibits platelet function",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Associated with an increased risk of adverse cardiovascular thrombotic events, including MI and stroke",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May increase risk of GI irritation, inflammation, ulceration, bleeding, and perforation",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Cautions",
+     "quote": "Hyperkalemia; increased risk with patients > 65 years of age",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May cause severe bronchospasm in patients with asthma",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    },
+    {
+     "heading": "Cautions",
+     "quote": "May cause new onset hypertension or worsening of existing hypertension",
+     "doc": "smog",
+     "page": 148,
+     "pdf": "FY27_SMOG_part2.pdf",
+     "pdfPage": 49
+    }
+   ],
+   "reason": "SMOG FY27 p. 148 gives IV 15-30 mg q 6 hrs for adults >= 50 kg and 15 mg q 6 hours only for adults >= 65 years and/or <= 50 kg; ruling 1.9 said IV 15 mg q6h. Held until the medical authority confirms."
+  },
+  "MORPHINE SULFATE": {
+   "item": "1.4",
+   "source": "pcc",
+   "mode": "replace",
+   "fields": [
+    {
+     "heading": "Indication(s)",
+     "quote": "For severe pain",
+     "doc": "pcc",
+     "page": 35
+    },
+    {
+     "heading": "Dosage(s)",
+     "quote": "2 - 4 mg IV",
+     "doc": "pcc",
+     "page": 36
+    },
+    {
+     "heading": "Scope",
+     "quote": "These medications should be used based on local protocols and policies put in place by your medical director or through direct teleconsultation guidance.",
+     "doc": "pcc",
+     "page": 35
+    }
+   ],
+   "reason": "Clinical review B1: the PCC medication table places morphine in the TCCC-CPP (Combat Paramedic/Provider) colour band (pp. 35-36), which no quote can carry. Held until the medical authority approves a scope line for the card."
+  }
+ }
+}

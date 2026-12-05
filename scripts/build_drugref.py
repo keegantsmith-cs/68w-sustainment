@@ -79,10 +79,16 @@ def load_overrides():
 
 
 def override_details(o):
-    groups = {}
+    """Quotes in file order. A new block starts whenever the heading changes, so a condition stays next to the
+    dose it governs (e.g. "Dosage(s): analgesia" then "Dosage(s): sedation ...")."""
+    out = []
     for f in o["fields"]:
-        groups.setdefault(f["heading"], []).append(f"\u201c{f['quote']}\u201d ({SOURCES[f['doc']][0]}, p. {f['page']})")
-    return [{"heading": h, "items": items} for h, items in groups.items()]
+        item = f"\u201c{f['quote']}\u201d ({SOURCES[f['doc']][0]}, p. {f['page']})"
+        if out and out[-1]["heading"] == f["heading"]:
+            out[-1]["items"].append(item)
+        else:
+            out.append({"heading": f["heading"], "items": [item]})
+    return out
 
 
 FIELD_ORDER = [("INDICATION(S)", "Indication(s)"), ("ROUTE(S)", "Route(s)"),
@@ -262,9 +268,10 @@ def main():
         sources = ([f"68W Current CPG Reconciled Drug Reference, {d['draft']}"] if d["draft"] else []) + \
                   ([f"PCC Antibiotic Medications card #PCC-SC-26 (04 Dec 2023), {d['pcc']}"] if d["pcc"] else [])
         meta = [["Generic name", nice(d["name"])]]
+        if o and o.get("trade"): d["trade"] = o["trade"]          # trade names printed on the ruling's source page
         if d["trade"]: meta.append(["Trade / product names", d["trade"]])
         if d["cls"]: meta.append(["Class", d["cls"]])
-        if d["extra"].get("usedBy"): meta.append(["PCC card: used by", d["extra"]["usedBy"]])
+        if d["extra"].get("usedBy") and not (o and o.get("mode") in ("replace", "new")): meta.append(["PCC card: used by", d["extra"]["usedBy"]])
         details = []
         card = d["card"]
         hold = None
@@ -278,7 +285,8 @@ def main():
         if o and o.get("mode") in ("replace", "new"):
             details.extend(override_details(o))
             if card:
-                details.extend({"heading": h, "text": strip_refs(card["fields"][k])} for k, h in KEEP_CARD_FIELDS)
+                keep = o.get("keepCardFields", [k for k, _ in KEEP_CARD_FIELDS])   # a ruling's source quote can replace one
+                details.extend({"heading": h, "text": strip_refs(card["fields"][k])} for k, h in KEEP_CARD_FIELDS if k in keep)
         elif approved:
             for key, heading in FIELD_ORDER:
                 details.append({"heading": heading, "text": strip_refs(card["fields"][key])})
@@ -291,7 +299,8 @@ def main():
         if d["extra"].get("indication") and not approved and not d["card"]:
             # PCC card text only on PCC-only entries; never mixed into reference cards (not part of the approval).
             details.append({"heading": "PCC card", "text": d["extra"]["indication"]})
-        details.append({"heading": "Listed in", "items": sources})
+        if sources:
+            details.append({"heading": "Listed in", "items": sources})
         docs.append(dict(
             id=f"drug-{slug(d['name'])}", title=nice(d["name"]),
             description=" · ".join(x for x in [d["cls"], d["trade"]] if x) or "Antibiotic (PCC card)",
@@ -299,7 +308,10 @@ def main():
             approvedDoses=approved,
             noticeLabel=("For information only." if approved and d["name"] in INFO_ONLY else
                          "Approved reference." if approved else "Dose held." if hold else "Index only."),
-            notice=(f"Dosing quoted word for word from {SOURCES[o['source']][0]} per the medical authority's ruling (item {o['item']}, "
+            notice=("For information only; not a 68W administration protocol. Dosing is quoted word for word from "
+                    f"{SOURCES[o['source']][0]} per the medical authority's ruling (item {o['item']}; {RULINGS_DATE}). Administration "
+                    "follows local protocol, credentialing and medical direction." if approved and o and d["name"] in INFO_ONLY else
+                    f"Dosing quoted word for word from {SOURCES[o['source']][0]} per the medical authority's ruling (item {o['item']}; "
                     f"{RULINGS_DATE}). Verify drug, concentration, dose, volume and route before every administration, and follow "
                     "local protocol, credentialing and medical direction." if approved and o and o.get("mode") in ("replace", "new") else
                     f"Card content approved by {APPROVAL['by']} on {APPROVAL['date']} ({APPROVAL['version']}). "
