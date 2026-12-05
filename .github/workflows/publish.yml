@@ -3,6 +3,7 @@
 # Change the class password:  Settings > Secrets and variables > Actions > CLASS_PASSWORD (edit),
 #                             then Actions > "Encrypt and publish site" > Run workflow.
 # Optional class label:       Settings > Secrets and variables > Actions > Variables > CLASS_LABEL.
+# Custom domain:              Variables > CUSTOM_DOMAIN (e.g. caarng68wsustainment.org) + Settings > Pages > Custom domain.
 #
 # Where it publishes:
 #  - Default: GitHub Pages for THIS repository (Settings > Pages > Source: GitHub Actions).
@@ -47,6 +48,10 @@ jobs:
           CLASS_PASSWORD: ${{ secrets.CLASS_PASSWORD }}
           CLASS_LABEL: ${{ vars.CLASS_LABEL }}
         run: node scripts/encrypt-site.mjs
+
+      - name: Keep the custom domain (CNAME) in every publish
+        if: ${{ vars.CUSTOM_DOMAIN != '' }}
+        run: echo "${{ vars.CUSTOM_DOMAIN }}" > _site/CNAME
 
       - name: Package for GitHub Pages (this repository)
         if: ${{ vars.PUBLIC_REPO == '' }}

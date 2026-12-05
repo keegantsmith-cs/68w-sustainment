@@ -84,6 +84,8 @@ The published site is **encrypted**. Every PDF and content file is unreadable wi
 2. Optional: under **Variables**, set **CLASS_LABEL** (for example, `Sustainment class 27-02`). It's shown on the password screen.
 3. Go to **Actions → Encrypt and publish site → Run workflow**. In 2–3 minutes the site is re-encrypted under a brand-new key. Every device must enter the new password, and the old one opens nothing that's published afterward.
 
+**Custom domain:** the site's address is **caarng68wsustainment.org**. The workflow writes it into every publish from the `CUSTOM_DOMAIN` variable, so the domain setting survives each re-publish.
+
 The workflow also runs on every push to `main`, keeping the current password. Locally, `python3 -m http.server` serves the plain files with no password, for development. To test the encrypted build, run `CLASS_PASSWORD=... node scripts/encrypt-site.mjs` and serve `_site/`.
 
 **Limits:** copies a student already downloaded, or a phone cached for offline use, stay readable with the password they were opened with. Anyone who knows the current password can share it.
