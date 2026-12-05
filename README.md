@@ -76,11 +76,14 @@ The build checks every published field word for word against its PDF page. It fa
 - **Security:** the tracker locks after 15 minutes of inactivity or 2 minutes in the background. Each wrong passphrase doubles the wait before the next try, up to 60 seconds.
 - It's a working aid. **DTMS remains the system of record.**
 
-## Class password
-The medic site can ask for a class password, which an instructor sets per class and changes afterward.
-1. Open **/password-tool.html** on the site, for example https://keegantsmith-cs.github.io/68w-sustainment/password-tool.html.
-2. Enter the new password and an optional class label, then choose **Make password file**. (**Make "no password" file** turns the password off.)
-3. Copy the text, use the tool's link to open `class-password.json` on GitHub, paste over everything, and commit.
-4. Within a minute or two, every device has to enter the new password. The old one stops working.
+## Class password (encrypted site)
+The published site is **encrypted**. Every PDF and content file is unreadable without the class password, including when someone opens a file link directly. The GitHub workflow **Encrypt and publish site** builds it from this (private) repository.
 
-The file holds only a salted PBKDF2 hash, never the password. **This is a convenience gate, not security:** the site is static and public, so its PDFs and data files can still be reached directly. The Trainer Tracker has its own separate, encrypted passphrase and isn't affected.
+**Change the password (each class):**
+1. Go to **Settings → Secrets and variables → Actions → Secrets**, edit **CLASS_PASSWORD**, and save the new password (at least 8 characters).
+2. Optional: under **Variables**, set **CLASS_LABEL** (for example, `Sustainment class 27-02`). It's shown on the password screen.
+3. Go to **Actions → Encrypt and publish site → Run workflow**. In 2–3 minutes the site is re-encrypted under a brand-new key. Every device must enter the new password, and the old one opens nothing that's published afterward.
+
+The workflow also runs on every push to `main`, keeping the current password. Locally, `python3 -m http.server` serves the plain files with no password, for development. To test the encrypted build, run `CLASS_PASSWORD=... node scripts/encrypt-site.mjs` and serve `_site/`.
+
+**Limits:** copies a student already downloaded, or a phone cached for offline use, stay readable with the password they were opened with. Anyone who knows the current password can share it.

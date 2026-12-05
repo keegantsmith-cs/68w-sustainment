@@ -1,7 +1,8 @@
 // Offline support: caches the app shell, and any document a user opens.
 // Bump VERSION whenever you change the app files so phones pick up the update.
-const VERSION = "68w-v19";
-const SHELL = ["./", "index.html", "css/styles.css", "js/ictl.js", "js/cpg.js", "js/adtmc.js", "js/drugref.js", "js/tccc.js", "js/smog.js", "js/fieldcare.js", "js/data.js", "js/art.js", "js/app.js", "assets/icon.svg", "assets/vendor/pdfjs/pdf.min.js", "assets/vendor/pdfjs/pdf.worker.min.js", "manifest.webmanifest"];
+const VERSION = "68w-v20";
+const SHELL = ["./", "index.html", "css/styles.css", "js/boot.js", "js/art.js", "js/app.js", "assets/icon.svg", "assets/vendor/pdfjs/pdf.min.js", "assets/vendor/pdfjs/pdf.worker.min.js", "manifest.webmanifest"];
+// Content scripts and PDFs (plain in development, *.enc when published) are cached as they are fetched.
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

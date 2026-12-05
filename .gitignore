@@ -35,3 +35,6 @@ APPROVAL_LIST_EMAIL.html
 # Trainer Tracker exports must never be committed (trainee data)
 68w-tracker-*.json
 68w-tracker-*.csv
+
+# Encrypted site build output (published by the GitHub workflow, never committed)
+_site/

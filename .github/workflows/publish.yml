@@ -1,0 +1,81 @@
+# Encrypt the site with the class password and publish it.
+#
+# Change the class password:  Settings > Secrets and variables > Actions > CLASS_PASSWORD (edit),
+#                             then Actions > "Encrypt and publish site" > Run workflow.
+# Optional class label:       Settings > Secrets and variables > Actions > Variables > CLASS_LABEL.
+#
+# Where it publishes:
+#  - Default: GitHub Pages for THIS repository (Settings > Pages > Source: GitHub Actions).
+#    Keep this repository PRIVATE (needs a GitHub plan that allows Pages for private repositories).
+#  - Free alternative: set variable PUBLIC_REPO (e.g. owner/68w-sustainment) and secret DEPLOY_TOKEN
+#    (fine-grained token with Contents: read and write on that repository). The encrypted site is
+#    force-pushed to its gh-pages branch with no history, and this source repository stays private.
+name: Encrypt and publish site
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install PDF tools for the content checks
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+
+      - name: Check content rules
+        run: node scripts/check.js
+
+      - name: Encrypt site with the class password
+        env:
+          CLASS_PASSWORD: ${{ secrets.CLASS_PASSWORD }}
+          CLASS_LABEL: ${{ vars.CLASS_LABEL }}
+        run: node scripts/encrypt-site.mjs
+
+      - name: Package for GitHub Pages (this repository)
+        if: ${{ vars.PUBLIC_REPO == '' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Publish to the separate public repository
+        if: ${{ vars.PUBLIC_REPO != '' }}
+        env:
+          TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          REPO: ${{ vars.PUBLIC_REPO }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "DEPLOY_TOKEN secret is missing"; exit 1; fi
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "68w-publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish encrypted site"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" gh-pages
+
+  deploy:
+    needs: build
+    if: ${{ vars.PUBLIC_REPO == '' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
